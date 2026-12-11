@@ -1,0 +1,34 @@
+{{ define "main" -}}
+{{/*
+  AI slop mode can show an alternate, AI co-written version of a post.
+  Put it in the post's page bundle as slop.md (content/posts/<post>/slop.md),
+  or for a short one set slop_content = "..." in the front matter.
+  Posts without one show the normal content in both modes.
+*/}}
+{{ $alt := "" }}
+{{ with .Resources.GetMatch "slop.md" }}{{ $alt = .Content }}{{ end }}
+{{ if and (not $alt) .Params.slop_content }}{{ $alt = .RenderString .Params.slop_content }}{{ end }}
+<div class="post">
+  {{ partial "post/info.html" . }}
+  {{ if $alt }}
+  <p class="slop-only slop-version-note" aria-hidden="true">🤖 You're reading the AI co-written version of this post. Switch back to human mode for the original.</p>
+  <div class="post-body post-body--default has-slop-alt">{{ .Content }}</div>
+  <div class="post-body post-body--slop" data-slop-alt>{{ $alt }}</div>
+  {{ else }}
+  <p class="slop-only slop-version-note" aria-hidden="true">🤖 No AI version of this post yet, so here's the human one wearing a costume.</p>
+  {{ .Content }}
+  {{ end }}
+  {{ if (.Site.Params.listmonk) }}
+    {{ partial "post/listmonk_email_newsletters.html" . }}
+  {{ end }}
+  {{ partial "post/navigation.html" . }}
+  {{ if or (.Site.Params.remark42) (.Site.Config.Services.Disqus.Shortname) }}
+    {{ partial "post/comments.html" . }}
+  {{ end }}
+</div>
+{{- end }}
+{{ define "sidebar" }}
+  {{ if and (not .Params.hideToc) (not .Site.Params.hideToc) }}
+    {{ partial "table_of_contents.html" . }}
+  {{ end }}
+{{ end }}

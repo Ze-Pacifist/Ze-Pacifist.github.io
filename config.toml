@@ -42,7 +42,7 @@ publishDir = "docs"
     # matrix_url = "https://matrix.org"
     # telegram_url = "https://telegram.org"
     tryhackme_url = "https://tryhackme.com/p/ZPacifist"
-    twitter_url = "https://twitter.com/ZePacifist"
+    x_url = "https://x.com/ZePacifist"
     # xmpp_url = "https://xmpp.org"
     # youtube_url = "https://youtube.com"
 
@@ -101,6 +101,9 @@ publishDir = "docs"
                                           # For this to work though og_image and brand_url must be a path inside the assets directory
                                           # e.g. /assets/images/site/og-image.png becomes images/site/og-image.png
     # publisher_icon = ""                 # path to publisher icon - defaults to favicon, used in schema
+
+[params.author]
+    name = "ZePacifist"                   # shown in the sidebar footer: "© <year> ZePacifist"
 
 [taxonomies]
     series = 'series'
