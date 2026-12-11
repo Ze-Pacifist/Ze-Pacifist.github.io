@@ -1,0 +1,451 @@
+/*
+ * Site-specific styles. This file replaces the theme's empty custom.css.
+ *
+ * 1. The "AI slop" toggle button (visible in both modes)
+ * 2. AI slop mode: everything below is scoped to html.slop, so the normal
+ *    site looks exactly as before when slop mode is off.
+ */
+
+/* ---------------------------------------------------------------- */
+/* 1. Toggle button                                                  */
+/* ---------------------------------------------------------------- */
+
+.slop-toggle {
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+    z-index: 1000;
+    padding: 0.35rem 0.8rem;
+    border: 1px solid #515151;
+    border-radius: 999px;
+    background: #202020;
+    color: #fff;
+    font: 600 0.8rem/1.2 "Fira Sans", sans-serif;
+    letter-spacing: 0.02em;
+    cursor: pointer;
+    opacity: 0.85;
+    transition: opacity 0.2s, transform 0.2s;
+}
+
+.slop-toggle:hover,
+.slop-toggle:focus-visible {
+    opacity: 1;
+    transform: translateY(-1px);
+}
+
+.slop-toggle__on {
+    display: none;
+}
+
+/* On wide screens it sits in the empty top corner of the sidebar, so it never covers a post title. */
+@media (min-width: 48em) {
+    .slop-toggle {
+        right: auto;
+        left: 1rem;
+    }
+}
+
+/* On narrow screens the sidebar (with the light/dark switch) sits at the top. */
+@media (max-width: 47.99em) {
+    .slop-toggle {
+        top: auto;
+        bottom: 1rem;
+    }
+}
+
+/* Nothing slop-specific shows in normal mode. */
+html:not(.slop) .slop-only,
+html:not(.slop) [data-slop-alt] {
+    display: none !important;
+}
+
+/* ---------------------------------------------------------------- */
+/* 2. AI slop mode                                                   */
+/* ---------------------------------------------------------------- */
+
+html.slop body,
+html.slop body.dark-theme {
+    --slop-pink: #ff2bd6;
+    --slop-cyan: #00f0ff;
+    --slop-yellow: #f8e71c;
+    --slop-green: #00ff9c;
+    --slop-panel: rgba(18, 10, 36, 0.88);
+
+    --bkg-color: #07060d;
+    --text-color: #e8e6ff;
+    --post-title-color: var(--slop-pink);
+    --list-color: #b8b3e6;
+    --link-color: var(--slop-cyan);
+    --date-color: var(--slop-yellow);
+    --table-border-color: #3a1f5c;
+    --table-stripe-color: #120c22;
+    --code-color: var(--slop-green);
+    --code-background-color: #1a1030;
+    --code-block-color: #e8e6ff;
+    --code-block-background-color: #0d0a1a;
+    --sidebar-bg-color: #0b0716;
+    --sidebar-h1-color: var(--slop-pink);
+    --sidebar-a-color: var(--slop-cyan);
+    --sidebar-p-color: #9d8fd6;
+    --sidebar-socials-color: var(--slop-cyan);
+    --sidebar-img-border-color: var(--slop-pink);
+    --moon-sun-background-color: #2a1748;
+}
+
+/* swinging cards must never make the page scroll sideways */
+html.slop {
+    overflow-x: clip;
+}
+
+html.slop body {
+    overflow-x: clip;
+    background-color: var(--bkg-color);
+    background-image:
+        linear-gradient(rgba(255, 43, 214, 0.07) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 240, 255, 0.06) 1px, transparent 1px);
+    background-size: 32px 32px;
+    color: var(--text-color);
+    font-family: ui-monospace, "JetBrains Mono", "Fira Code", Menlo, Consolas, monospace;
+}
+
+/* scanlines */
+html.slop body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 999;
+    pointer-events: none;
+    background: repeating-linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 0, rgba(255, 255, 255, 0.025) 1px, transparent 1px, transparent 3px);
+}
+
+html.slop h1,
+html.slop h2,
+html.slop h3,
+html.slop h4,
+html.slop .post-title,
+html.slop .title {
+    font-family: ui-monospace, "JetBrains Mono", "Fira Code", Menlo, Consolas, monospace;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+html.slop h2,
+html.slop h3 {
+    color: var(--slop-cyan);
+    text-shadow: 0 0 12px rgba(0, 240, 255, 0.45);
+}
+
+html.slop a {
+    text-decoration: none;
+    border-bottom: 1px dashed currentColor;
+}
+
+html.slop a:hover {
+    color: var(--slop-pink);
+    text-shadow: 0 0 8px var(--slop-pink);
+}
+
+html.slop .sidebar {
+    border-right: 1px solid rgba(255, 43, 214, 0.4);
+    box-shadow: 0 0 30px rgba(255, 43, 214, 0.15);
+}
+
+html.slop .sidebar a,
+html.slop .sidebar-about a {
+    border-bottom: none;
+}
+
+/* glitchy brand name, a bit smaller so the monospace capitals fit inside its card */
+html.slop .brand h1 {
+    font-size: 1em;
+    overflow-wrap: anywhere;
+    animation: slop-glitch 3.2s infinite steps(1);
+}
+
+@keyframes slop-glitch {
+    0%, 86%, 100% { text-shadow: 0 0 10px rgba(255, 43, 214, 0.6); transform: none; }
+    88% { text-shadow: -3px 0 var(--slop-cyan), 3px 0 var(--slop-pink); transform: translateX(2px) skewX(-8deg); }
+    90% { text-shadow: 3px 0 var(--slop-cyan), -3px 0 var(--slop-yellow); transform: translateX(-3px); }
+    93% { text-shadow: -2px 1px var(--slop-green), 2px -1px var(--slop-pink); transform: skewX(6deg); }
+}
+
+/* the toggle in slop mode */
+html.slop .slop-toggle {
+    border-color: var(--slop-pink);
+    background: linear-gradient(90deg, var(--slop-pink), #7b2bff, var(--slop-cyan));
+    background-size: 200% 100%;
+    color: #fff;
+    font-family: ui-monospace, Menlo, Consolas, monospace;
+    box-shadow: 0 0 16px rgba(255, 43, 214, 0.6);
+    animation: slop-gradient 4s linear infinite;
+    opacity: 1;
+}
+
+html.slop .slop-toggle__off { display: none; }
+html.slop .slop-toggle__on { display: inline; }
+
+@keyframes slop-gradient {
+    to { background-position: 200% 0; }
+}
+
+/* the alternate, AI co-written version of a post (when one exists) */
+html.slop .post-body--default.has-slop-alt {
+    display: none;
+}
+
+html.slop .slop-version-note {
+    display: inline-block;
+    padding: 0.3rem 0.6rem;
+    border: 1px dashed var(--slop-yellow);
+    color: var(--slop-yellow);
+    font-size: 0.8rem;
+}
+
+/* ---- loose, swinging cards ---- */
+
+html.slop .slop-swing {
+    position: relative;
+    transform-origin: 0 0;
+    transform: rotate(var(--slop-angle, 0deg));
+    padding: 0.75rem 1rem;
+    border: 1px solid rgba(0, 240, 255, 0.35);
+    background: var(--slop-panel);
+    box-shadow: 6px 6px 0 rgba(255, 43, 214, 0.35), 0 0 18px rgba(0, 240, 255, 0.12);
+    cursor: grab;
+    will-change: transform;
+}
+
+/* list entries sit close together; give the loose ones room so they don't rest on top of their neighbours */
+html.slop .entries > li.slop-swing,
+html.slop .posts > .post.slop-swing {
+    margin-top: 1.25rem;
+    margin-bottom: 1.25rem;
+}
+
+html.slop .slop-swing.slop-dragging {
+    z-index: 50;
+    cursor: grabbing;
+    user-select: none;
+}
+
+html.slop .slop-pin {
+    position: absolute;
+    top: -7px;
+    left: -7px;
+    z-index: 2;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 35%, #fff, var(--slop-pink) 45%, #6a0050);
+    box-shadow: 0 0 8px var(--slop-pink);
+}
+
+/* ---- headings that regenerate ---- */
+
+html.slop .slop-typing::after,
+html.slop .slop-cursor::after {
+    content: "▋";
+    margin-left: 2px;
+    color: var(--slop-green);
+    animation: slop-blink 0.8s steps(1) infinite;
+}
+
+@keyframes slop-blink {
+    50% { opacity: 0; }
+}
+
+/* ---- status bar ---- */
+
+html.slop .slop-statusbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1.2rem;
+    align-items: center;
+    margin-bottom: 2rem;
+    padding: 0.4rem 0.8rem;
+    border: 1px solid rgba(0, 255, 156, 0.4);
+    color: var(--slop-green);
+    font-size: 0.75rem;
+    text-transform: lowercase;
+}
+
+html.slop .slop-statusbar__dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--slop-green);
+    box-shadow: 0 0 8px var(--slop-green);
+    animation: slop-blink 1.4s steps(1) infinite;
+}
+
+html.slop .slop-statusbar__blink {
+    animation: slop-blink 2s steps(1) infinite;
+}
+
+/* ---- stray TODO notes ---- */
+
+html.slop .slop-todo {
+    display: inline-block;
+    margin: 0.5rem 0 1.5rem;
+    padding: 0.5rem 0.8rem;
+    background: var(--slop-yellow);
+    color: #1a1030;
+    font-size: 0.8rem;
+    font-weight: 700;
+    transform: rotate(var(--slop-tilt, -2deg));
+    box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.6);
+}
+
+html.slop .slop-todo.slop-swing {
+    transform: rotate(var(--slop-angle, 0deg));
+    background: var(--slop-yellow);
+    color: #1a1030;
+}
+
+/* ---- the section that never finishes loading ---- */
+
+html.slop .slop-loading {
+    display: block;
+    margin: 1.5rem 0;
+    padding: 1rem;
+    border: 1px dashed rgba(255, 43, 214, 0.6);
+}
+
+html.slop .slop-loading__label {
+    margin-bottom: 0.75rem;
+    color: var(--slop-pink);
+    font-size: 0.8rem;
+}
+
+html.slop .slop-dots::after {
+    content: "";
+    animation: slop-dots 1.5s steps(4) infinite;
+}
+
+@keyframes slop-dots {
+    0% { content: ""; }
+    25% { content: "."; }
+    50% { content: ".."; }
+    75% { content: "..."; }
+}
+
+html.slop .slop-skeleton {
+    height: 0.8rem;
+    margin-bottom: 0.6rem;
+    border-radius: 3px;
+    background: linear-gradient(90deg, #1d1236 0%, #3a1f5c 40%, #1d1236 80%);
+    background-size: 200% 100%;
+    animation: slop-shimmer 1.6s linear infinite;
+}
+
+html.slop .slop-skeleton--short {
+    width: 60%;
+}
+
+@keyframes slop-shimmer {
+    from { background-position: 100% 0; }
+    to { background-position: -100% 0; }
+}
+
+/* ---- a paragraph that trails off, then resumes ---- */
+
+html.slop .slop-trail {
+    display: inline;
+    color: var(--slop-pink);
+}
+
+html.slop .slop-trail__note {
+    display: inline-block;
+    margin: 0 0.4rem;
+    padding: 0 0.4rem;
+    border: 1px solid var(--slop-pink);
+    border-radius: 3px;
+    font-size: 0.7rem;
+    animation: slop-blink 2.4s steps(1) infinite;
+}
+
+/* ---- hallucination confidence meter ---- */
+
+html.slop .slop-meter {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin: 0.5rem 0;
+    color: var(--slop-yellow);
+    font-size: 0.7rem;
+    text-transform: uppercase;
+}
+
+html.slop .slop-meter__track {
+    position: relative;
+    flex: 0 1 10rem;
+    height: 0.5rem;
+    border: 1px solid var(--slop-yellow);
+}
+
+html.slop .slop-meter__fill {
+    position: absolute;
+    inset: 0 auto 0 0;
+    background: linear-gradient(90deg, var(--slop-green), var(--slop-yellow), var(--slop-pink));
+    transition: width 0.8s ease;
+}
+
+/* ---- disclaimers that delete themselves ---- */
+
+html.slop .slop-toast {
+    position: fixed;
+    left: 1rem;
+    bottom: 1rem;
+    z-index: 1001;
+    display: flex;
+    max-width: min(28rem, calc(100vw - 2rem));
+    gap: 0.5rem;
+    padding: 0.6rem 0.9rem;
+    border: 1px solid var(--slop-pink);
+    background: rgba(7, 6, 13, 0.95);
+    color: var(--text-color);
+    font-size: 0.8rem;
+    box-shadow: 0 0 20px rgba(255, 43, 214, 0.35);
+    opacity: 0;
+    transform: translateY(1rem);
+    pointer-events: none;
+    transition: opacity 0.25s, transform 0.25s;
+}
+
+html.slop .slop-toast--visible {
+    opacity: 1;
+    transform: none;
+}
+
+html.slop .slop-toast__icon {
+    color: var(--slop-yellow);
+}
+
+@media (max-width: 47.99em) {
+    html.slop .slop-toast {
+        bottom: 4rem;
+    }
+
+    /* Between 480px and 768px the theme lets a wide code block stretch the
+       post past the screen; with sideways scrolling clipped that text would
+       be hidden, so keep the post inside the screen in slop mode. */
+    html.slop .container.content {
+        max-width: min(38rem, 100%);
+        min-width: 0;
+    }
+}
+
+/* ---- reduced motion: keep the skin, drop the movement ---- */
+
+@media (prefers-reduced-motion: reduce) {
+    html.slop *,
+    html.slop *::before,
+    html.slop *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    html.slop .slop-swing {
+        cursor: auto;
+    }
+}
