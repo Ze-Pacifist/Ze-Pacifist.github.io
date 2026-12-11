@@ -37,6 +37,14 @@
     display: none;
 }
 
+/* On wide screens it sits in the empty top corner of the sidebar, so it never covers a post title. */
+@media (min-width: 48em) {
+    .slop-toggle {
+        right: auto;
+        left: 1rem;
+    }
+}
+
 /* On narrow screens the sidebar (with the light/dark switch) sits at the top. */
 @media (max-width: 47.99em) {
     .slop-toggle {
@@ -82,6 +90,11 @@ html.slop body.dark-theme {
     --sidebar-socials-color: var(--slop-cyan);
     --sidebar-img-border-color: var(--slop-pink);
     --moon-sun-background-color: #2a1748;
+}
+
+/* swinging cards must never make the page scroll sideways */
+html.slop {
+    overflow-x: clip;
 }
 
 html.slop body {
@@ -142,8 +155,10 @@ html.slop .sidebar-about a {
     border-bottom: none;
 }
 
-/* glitchy brand name */
+/* glitchy brand name, a bit smaller so the monospace capitals fit inside its card */
 html.slop .brand h1 {
+    font-size: 1em;
+    overflow-wrap: anywhere;
     animation: slop-glitch 3.2s infinite steps(1);
 }
 
@@ -198,6 +213,13 @@ html.slop .slop-swing {
     box-shadow: 6px 6px 0 rgba(255, 43, 214, 0.35), 0 0 18px rgba(0, 240, 255, 0.12);
     cursor: grab;
     will-change: transform;
+}
+
+/* list entries sit close together; give the loose ones room so they don't rest on top of their neighbours */
+html.slop .entries > li.slop-swing,
+html.slop .posts > .post.slop-swing {
+    margin-top: 1.25rem;
+    margin-bottom: 1.25rem;
 }
 
 html.slop .slop-swing.slop-dragging {
@@ -402,6 +424,14 @@ html.slop .slop-toast__icon {
 @media (max-width: 47.99em) {
     html.slop .slop-toast {
         bottom: 4rem;
+    }
+
+    /* Between 480px and 768px the theme lets a wide code block stretch the
+       post past the screen; with sideways scrolling clipped that text would
+       be hidden, so keep the post inside the screen in slop mode. */
+    html.slop .container.content {
+        max-width: min(38rem, 100%);
+        min-width: 0;
     }
 }
 

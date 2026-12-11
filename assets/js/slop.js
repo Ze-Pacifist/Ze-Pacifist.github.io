@@ -394,6 +394,9 @@
         var original = target.dataset.slopText || target.textContent;
         target.dataset.slopText = original;
         target.dataset.slopBusy = "1";
+        // keep the heading's height while it is retyped, so the page below doesn't jump
+        var block = target.closest("h1, h2, h3") || target;
+        block.style.minHeight = block.offsetHeight + "px";
         target.setAttribute("aria-label", original);
         target.classList.add("slop-typing");
         var i = original.length;
@@ -416,6 +419,7 @@
 
     function restoreHeading(target) {
         if (target.dataset.slopText) target.textContent = target.dataset.slopText;
+        (target.closest("h1, h2, h3") || target).style.minHeight = "";
         target.classList.remove("slop-typing");
         target.removeAttribute("aria-label");
         delete target.dataset.slopBusy;
