@@ -447,6 +447,13 @@ html.slop .slop-toast__icon {
     overflow-x: auto;
 }
 
+/* Long unbroken URLs and inline code in the text wrap instead of making the
+   post scroll sideways. (Code blocks keep their lines and scroll instead.) */
+.container.content p,
+.container.content li {
+    overflow-wrap: break-word;
+}
+
 /* ---- reduced motion: keep the skin, drop the movement ---- */
 
 @media (prefers-reduced-motion: reduce) {
