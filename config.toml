@@ -1,5 +1,5 @@
 baseURL = "/"
-languageCode = "en-us"
+locale = "en-us"
 theme = "poison"
 pluralizelisttitles = false   # removes the automatically appended "s" on sidebar entries
 publishDir = "docs"
@@ -104,6 +104,9 @@ publishDir = "docs"
 
 [params.author]
     name = "ZePacifist"                   # shown in the sidebar footer: "© <year> ZePacifist"
+
+[module.hugoVersion]
+    min = "0.158.0"                       # locale and .Site.Language.Locale need Hugo 0.158 or newer
 
 [taxonomies]
     series = 'series'

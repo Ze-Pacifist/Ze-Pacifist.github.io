@@ -1,5 +1,7 @@
 # Blog
 
+Built with Hugo 0.172.1 (0.158.0 or newer is required). The site is built into `docs/`, which GitHub Pages serves.
+
 ## Useful commands
 
 ```
