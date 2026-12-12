@@ -1,3 +1,14 @@
+<script>
+/* QA probe, preview branch only */
+(function(){var errs=[];window.addEventListener('error',function(e){errs.push(e.message)});
+window.addEventListener('load',function(){setTimeout(function(){
+var d=document.documentElement,w=window.innerWidth,over=[];
+document.querySelectorAll('.content *').forEach(function(el){var r=el.getBoundingClientRect();if(r.right>w+1&&!el.closest('pre'))over.push(el.tagName)});
+var pres=document.querySelectorAll('.content pre'),scrolling=0;pres.forEach(function(p){if(p.scrollWidth>p.clientWidth+1)scrolling++});
+var t='QA sw='+d.scrollWidth+' iw='+w+' bodysw='+document.body.scrollWidth+' over='+over.length+(over.length?'('+over.slice(0,3).join(',')+')':'')+' pre='+pres.length+' scrollingPre='+scrollingPre(scrolling)+' errs='+errs.length+(errs.length?' '+errs.join('|'):'');
+function scrollingPre(n){return n}
+document.title=t;var b=document.createElement('div');b.textContent=t;b.style.cssText='position:fixed;left:0;top:0;z-index:99999;background:#ff0;color:#000;font:11px monospace;padding:2px;max-width:100vw';document.body.appendChild(b);},1500)});})();
+</script>
 {{/* AI slop mode: apply the saved choice before first paint so pages don't flash. */}}
 <script>
 (function () {
