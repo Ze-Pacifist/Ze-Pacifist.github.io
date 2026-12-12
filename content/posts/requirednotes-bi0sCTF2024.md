@@ -82,8 +82,6 @@ await browser.close();
 Problem number 1 is that unlike typical XSS challenges where admin bot visits a url with attacker content, here the bot only vists a pre-set url. The content of Healthcheck note is not under our control. Or is it?
 Problem number 2 is that javascript execution is disabled.
 
-<br>
-
 Lets tackle problem number 2 first. Looking closer at the /search endpoint, we can discover a leak oracle.
 ```javascript
 app.get('/search/:noteId', (req, res) => {
@@ -126,7 +124,6 @@ The search endpoint is only accessible by localhost.
 Hence we need to find a way to make use of the admin bot to utilize the oracle in `/search` endpoint to leak flag note id.
 
 ---
-<br>
 
 The challenge uses protobufjs 7.2.3 which has a prototype pollution CVE [https://www.code-intelligence.com/blog/cve-protobufjs-prototype-pollution-cve-2023-36665](https://www.code-intelligence.com/blog/cve-protobufjs-prototype-pollution-cve-2023-36665) 
 Calling protobuf.parse() with attacker controlled schema is possible due to the file write to settings.proto in the `/customise` endpoint
@@ -166,7 +163,6 @@ app.post('/create', (req, res) => {
     errMsg = Note.verify(requestBody);
 ...
 ```
-<br>
 
 Now that we have prototype pollution, we can make use of that to pollute some properties that will load an attacker note instead of Healthcheck note when admin bot visits.
 
