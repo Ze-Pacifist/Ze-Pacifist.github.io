@@ -427,13 +427,31 @@ html.slop .slop-toast__icon {
         bottom: 4rem;
     }
 
-    /* Between 480px and 768px the theme lets a wide code block stretch the
-       post past the screen; with sideways scrolling clipped that text would
-       be hidden, so keep the post inside the screen in slop mode. */
-    html.slop .container.content {
+}
+
+/* ---- code blocks on mid-size screens (both modes) ---- */
+
+/* Between 480px and 768px the theme gives the post `margin-right: auto`,
+   so it shrinks to fit its widest line (up to 38rem) and a long code line
+   pushes the whole post past the screen. Keep the post inside the screen,
+   and let code blocks scroll sideways inside their own box instead. */
+@media (max-width: 47.99em) {
+    .container.content {
         max-width: min(38rem, 100%);
         min-width: 0;
     }
+}
+
+.content pre {
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+/* Long unbroken URLs and inline code in the text wrap instead of making the
+   post scroll sideways. (Code blocks keep their lines and scroll instead.) */
+.container.content p,
+.container.content li {
+    overflow-wrap: break-word;
 }
 
 /* ---- reduced motion: keep the skin, drop the movement ---- */
