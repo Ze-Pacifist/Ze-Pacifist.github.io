@@ -31,7 +31,7 @@
 
 
 
-<script defer language="javascript" type="text/javascript" src="/js/bundle.min.5991d603939a6d188be342b278a4555db90f163903158c623d2c39fde3d82cb3.js"></script>
+<script defer language="javascript" type="text/javascript" src="/js/bundle.min.d451ff92e80abc2a828eb9bb262e4db374bd4e954642f9245c54eec84bf690f3.js"></script>
 
 
 
@@ -118,13 +118,13 @@
 
 
 
-<meta name="generator" content="Hugo 0.147.3">
+<meta name="generator" content="Hugo 0.172.1">
 
 
     
     
 
-<link type="text/css" rel="stylesheet" href="/css/bundle.min.b5eaddd9a28696cdc8c031f4520174a4bdea465f9e0b47bb0ec6846a5bd100fc.css">
+<link type="text/css" rel="stylesheet" href="/css/bundle.min.cb07e71d6df1e9ac23937466ae0d1f2c24a179fffc3c35bd5f71c845e1968ac7.css">
 
 
     
@@ -486,13 +486,13 @@ powered by <a target="_blank" href="https://gohugo.io">Hugo</a> | themed with <a
 <p>Invoke the &ldquo;cg-lambda-[ CloudGoat ID ]&rdquo; Lambda function.</p>
 <h3 id="solution">Solution</h3>
 <p>Start the scenario</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>cloudgoat create ec2_ssrf
-</span></span></code></pre></div><p><img src="image.png" alt="Scenario started"></p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>cloudgoat create ec2_ssrf
+</span></span></code></pre></div><p><img src="/posts/cloud-security-11/image.png" alt="Scenario started"></p>
 <p>We start off as the user <code>solus-cgid200ztfno5c</code>
-<img src="image-1.png" alt="solus user identity"></p>
+<img src="/posts/cloud-security-11/image-1.png" alt="solus user identity"></p>
 <p>For this scenario, the summary gives us a very good idea about the path we have to take to reach the scenario goal. Trying to list out the iam polices of the user/listing out the roles etc. all gives not authorized error so we can go right ahead and list out the lambda functions.</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-json" data-lang="json"><span style="display:flex;"><span><span style="color:#75715e">// aws lambda list-functions --profile solus --region us-east-1
-</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>{
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-json" data-lang="json"><span style="display:flex;"><span><span style="color:#75715e">// aws lambda list-functions --profile solus --region us-east-1
+</span></span></span><span style="display:flex;"><span>{
 </span></span><span style="display:flex;"><span>    <span style="color:#f92672">&#34;Functions&#34;</span>: [
 </span></span><span style="display:flex;"><span>        {
 </span></span><span style="display:flex;"><span>            <span style="color:#f92672">&#34;FunctionName&#34;</span>: <span style="color:#e6db74">&#34;cg-lambda-cgid200ztfno5c&#34;</span>,
@@ -536,21 +536,21 @@ powered by <a target="_blank" href="https://gohugo.io">Hugo</a> | themed with <a
 </span></span><span style="display:flex;"><span>    ]
 </span></span><span style="display:flex;"><span>}
 </span></span></code></pre></div><p>Here we can see the lambda function <code>cg-lambda-cgid200ztfno5c</code> which is the function we have to invoke to finish this scenario but the current user cannot invoke it. In the environment variables of this lambda function we can see aws creds using we can setup solus2 profile to see what it has access to.
-<img src="image-2.png" alt="solus2 setup"></p>
+<img src="/posts/cloud-security-11/image-2.png" alt="solus2 setup"></p>
 <p>We now have a new user profile and this has access to describe the running ec2 instances using the following command.</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>aws ec2 describe-instances --profile solus2 --region us-east-1
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>aws ec2 describe-instances --profile solus2 --region us-east-1
 </span></span></code></pre></div><p>Using this we can get the running ec2 instance and its associated ip address.</p>
-<p><img src="image-4.png" alt="website visit">
+<p><img src="/posts/cloud-security-11/image-4.png" alt="website visit">
 On visiting the website, it asks for URL which points at possible SSRF attack.
 We can give <code>&lt;ip&gt;?url=example.com</code> to confirm.
-<img src="image-5.png" alt="ssrf confirmed">
+<img src="/posts/cloud-security-11/image-5.png" alt="ssrf confirmed">
 This confirms SSRF attack.</p>
 <p>With the SSRF, we can make use of <a href="https://hackingthe.cloud/aws/exploitation/ec2-metadata-ssrf/" target="_blank">Steal EC2 Metadata Credentials via SSRF</a> to get credentials.</p>
-<p><img src="image-3.png" alt="get creds with ssrf"></p>
+<p><img src="/posts/cloud-security-11/image-3.png" alt="get creds with ssrf"></p>
 <p>This profile has access to an S3 bucket which contains a file name <code>credentials</code>
-<img src="image-6.png" alt="s3 bucket enum"></p>
+<img src="/posts/cloud-security-11/image-6.png" alt="s3 bucket enum"></p>
 <p>Copy the file and cat it to reveal the final iam credentials.</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>aws s3 cp s3://cg-secret-s3-bucket-cgid200ztfno5c/aws/credentials . --profile solus3
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>aws s3 cp s3://cg-secret-s3-bucket-cgid200ztfno5c/aws/credentials . --profile solus3
 </span></span><span style="display:flex;"><span><span style="color:#75715e">#download: s3://cg-secret-s3-bucket-cgid200ztfno5c/aws/credentials to ./credentials</span>
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span>cat credentials
@@ -559,7 +559,7 @@ This confirms SSRF attack.</p>
 </span></span><span style="display:flex;"><span><span style="color:#75715e"># aws_secret_access_key = &lt;secret access key&gt;</span>
 </span></span><span style="display:flex;"><span><span style="color:#75715e"># region = us-east-1</span>
 </span></span></code></pre></div><p>Using these creds we can invoke the aws lambda function and finish the scenario.</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>aws lambda invoke --function-name cg-lambda-cgid200ztfno5c ./out.txt --profile solus4 --region us-east-1
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>aws lambda invoke --function-name cg-lambda-cgid200ztfno5c ./out.txt --profile solus4 --region us-east-1
 </span></span><span style="display:flex;"><span><span style="color:#75715e"># {</span>
 </span></span><span style="display:flex;"><span><span style="color:#75715e">#     &#34;StatusCode&#34;: 200,</span>
 </span></span><span style="display:flex;"><span><span style="color:#75715e">#     &#34;ExecutedVersion&#34;: &#34;$LATEST&#34;</span>
@@ -567,7 +567,7 @@ This confirms SSRF attack.</p>
 </span></span><span style="display:flex;"><span>cat out.txt
 </span></span><span style="display:flex;"><span><span style="color:#75715e"># &#34;You win!&#34;</span>
 </span></span></code></pre></div><p>Stop the scenario</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>cloudgoat destroy ec2_ssrf
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>cloudgoat destroy ec2_ssrf
 </span></span></code></pre></div>
   
   

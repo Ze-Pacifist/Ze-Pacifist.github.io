@@ -31,7 +31,7 @@
 
 
 
-<script defer language="javascript" type="text/javascript" src="/js/bundle.min.5991d603939a6d188be342b278a4555db90f163903158c623d2c39fde3d82cb3.js"></script>
+<script defer language="javascript" type="text/javascript" src="/js/bundle.min.d451ff92e80abc2a828eb9bb262e4db374bd4e954642f9245c54eec84bf690f3.js"></script>
 
 
 
@@ -118,13 +118,13 @@
 
 
 
-<meta name="generator" content="Hugo 0.147.3">
+<meta name="generator" content="Hugo 0.172.1">
 
 
     
     
 
-<link type="text/css" rel="stylesheet" href="/css/bundle.min.b5eaddd9a28696cdc8c031f4520174a4bdea465f9e0b47bb0ec6846a5bd100fc.css">
+<link type="text/css" rel="stylesheet" href="/css/bundle.min.cb07e71d6df1e9ac23937466ae0d1f2c24a179fffc3c35bd5f71c845e1968ac7.css">
 
 
     
@@ -485,7 +485,8 @@ powered by <a target="_blank" href="https://gohugo.io">Hugo</a> | themed with <a
 <pre><code>' or count(//staff)=**NUM**  or '2'='1
 </code></pre>
 <blockquote>
-<p>Basic XPath queries consist of path expressions. / will select from the root node, while // will select nodes no matter where they are in the document. That is why using “//staff” has the same effect as using “/military/district/staff”.</p></blockquote>
+<p>Basic XPath queries consist of path expressions. / will select from the root node, while // will select nodes no matter where they are in the document. That is why using “//staff” has the same effect as using “/military/district/staff”.</p>
+</blockquote>
 <p>I used intruder in burp suite to brute force the value of **NUM **to find the exact number of occurrences of “staff” and here we can see that the length of the response corresponding to value 16 is different from the others and on inspecting the response, we can see that it returns true, indicating that there are exactly 16 “staff” nodes.</p>
 <p><img src="https://cdn-images-1.medium.com/max/2000/1*WG1nX4D2U037oNJDyAcOxg.png" alt=""></p>
 <p>After confirming that the basic structure of the XML document in the server is similar to that of the one provided, we can make the following assumption.</p>
@@ -531,7 +532,8 @@ powered by <a target="_blank" href="https://gohugo.io">Hugo</a> | themed with <a
 <p>Running this script gives us the first 21 characters of the flag i.e. the first part. According to the given XML document, changing POS in the following segment of the code to 2 should give us the second part of the flag. <em>//selfDestructCode[position()=POS]</em></p>
 <p>But as we found earlier, there is nothing in the second part of “selfDestructCode” :(</p>
 <blockquote>
-<p>This is where I got stuck for a while but then I thought that maybe they had moved the flag to some other part of the document. So to find the flag, we basically have to extract the entire XML document.</p></blockquote>
+<p>This is where I got stuck for a while but then I thought that maybe they had moved the flag to some other part of the document. So to find the flag, we basically have to extract the entire XML document.</p>
+</blockquote>
 <p>This is where understanding the structure of the XML document came into play. In the given XML file, each “staff” node had 4 child nodes and the one with “selfDestructCode” had 5 child node. So maybe if we find the “staff” nodes with unique number of child nodes, we would only have to map out that part. But that turned out to be somewhat misleading as the first “staff” node itself had more than 20 child nodes contradictory to the expected 4 or 5😐. It was not an entire waste of time because upon further enumeration, I found out that every “staff” node after the 10th one had no child nodes.</p>
 <pre><code>This is the syntax used to find the number of child nodes: count(//staff[position()=POS]/child::node())=NUM  or '2'='1&quot;
 </code></pre>
@@ -578,7 +580,8 @@ if(f==0):
 <p><img src="https://cdn-images-1.medium.com/max/2000/1*1GhJMzNWGTja3syETLSO8A.png" alt=""></p>
 <p>The output of the script looks like this.</p>
 <blockquote>
-<p>Joining the two parts together, we get this flag: CHTB{Th3_3xTr4_l3v3l_4Cc3s$_c0nTr0l}</p></blockquote>
+<p>Joining the two parts together, we get this flag: CHTB{Th3_3xTr4_l3v3l_4Cc3s$_c0nTr0l}</p>
+</blockquote>
 <p>This was an amazing challenge and I learned a lot about X-Path injection and XML databases. If you have not already attempted this challenge and others from the <a href="https://ctf.hackthebox.eu/ctf/82" target="_blank">Cyber apocalypse CTF</a>, I highly recommend you do.</p>
 <p>If you would like to read more about X-Path injection I highly recommend the following articles:
 <a href="https://medium.com/@shatabda/security-xpath-injection-what-how-3162a0d4033b" target="_blank"><strong>Security: XPath Injection. What? How?</strong>

@@ -31,7 +31,7 @@
 
 
 
-<script defer language="javascript" type="text/javascript" src="/js/bundle.min.5991d603939a6d188be342b278a4555db90f163903158c623d2c39fde3d82cb3.js"></script>
+<script defer language="javascript" type="text/javascript" src="/js/bundle.min.d451ff92e80abc2a828eb9bb262e4db374bd4e954642f9245c54eec84bf690f3.js"></script>
 
 
 
@@ -118,13 +118,13 @@
 
 
 
-<meta name="generator" content="Hugo 0.147.3">
+<meta name="generator" content="Hugo 0.172.1">
 
 
     
     
 
-<link type="text/css" rel="stylesheet" href="/css/bundle.min.b5eaddd9a28696cdc8c031f4520174a4bdea465f9e0b47bb0ec6846a5bd100fc.css">
+<link type="text/css" rel="stylesheet" href="/css/bundle.min.cb07e71d6df1e9ac23937466ae0d1f2c24a179fffc3c35bd5f71c845e1968ac7.css">
 
 
     
@@ -483,8 +483,8 @@ powered by <a target="_blank" href="https://gohugo.io">Hugo</a> | themed with <a
 <p>gen_img() used for generating captcha image.</p>
 <p><a href="http://web1.utctf.live:7132/" target="_blank">http://web1.utctf.live:7132/</a></p>
 <p>solve 1000 captchas to get flag.</p>
-<p><img src="rerecaptcha%20ae598444fed04520a50c56884c2bb492/Untitled.png" alt="Untitled"></p>
-<p><img src="rerecaptcha%20ae598444fed04520a50c56884c2bb492/Untitled%201.png" alt="Untitled"></p>
+<p><img src="/posts/rerecaptcha-utctf2022/rerecaptcha%20ae598444fed04520a50c56884c2bb492/Untitled.png" alt="Untitled"></p>
+<p><img src="/posts/rerecaptcha-utctf2022/rerecaptcha%20ae598444fed04520a50c56884c2bb492/Untitled%201.png" alt="Untitled"></p>
 <p>cookie corresponds to captcha</p>
 <p>cookie changes when captcha changes</p>
 <p>so that means we can use cookie as sort of progress tracker/checkpoint to which we can come back to if captcha is wrong.</p>
@@ -495,7 +495,7 @@ powered by <a target="_blank" href="https://gohugo.io">Hugo</a> | themed with <a
 <p>notice that all images have same background</p>
 <p>This means that if we have the original background image, we can take the difference / xor of our captcha to get a clean image.</p>
 <p>script to collect images.</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#f92672">import</span> requests <span style="color:#66d9ef">as</span> re
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#f92672">import</span> requests <span style="color:#66d9ef">as</span> re
 </span></span><span style="display:flex;"><span><span style="color:#f92672">import</span> base64
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span>url<span style="color:#f92672">=</span><span style="color:#e6db74">&#34;http://web1.utctf.live:7132/&#34;</span>
@@ -510,7 +510,7 @@ powered by <a target="_blank" href="https://gohugo.io">Hugo</a> | themed with <a
 </span></span></code></pre></div><p>ocr config options <a href="https://stackoverflow.com/questions/44619077/pytesseract-ocr-multiple-config-options" target="_blank">https://stackoverflow.com/questions/44619077/pytesseract-ocr-multiple-config-options</a></p>
 <p><a href="https://wilsonmar.github.io/tesseract/" target="_blank">https://wilsonmar.github.io/tesseract/</a> oem 1 -neural engine mode.</p>
 <p>extracting background.</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#f92672">from</span> PIL <span style="color:#f92672">import</span> Image
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#f92672">from</span> PIL <span style="color:#f92672">import</span> Image
 </span></span><span style="display:flex;"><span><span style="color:#f92672">import</span> pytesseract
 </span></span><span style="display:flex;"><span><span style="color:#f92672">from</span> collections <span style="color:#f92672">import</span> Counter
 </span></span><span style="display:flex;"><span>pixel <span style="color:#f92672">=</span> [[{} <span style="color:#66d9ef">for</span> j <span style="color:#f92672">in</span> range(<span style="color:#ae81ff">150</span>)] <span style="color:#66d9ef">for</span> i <span style="color:#f92672">in</span> range(<span style="color:#ae81ff">500</span>)]
@@ -549,7 +549,7 @@ powered by <a target="_blank" href="https://gohugo.io">Hugo</a> | themed with <a
 <p>especially where the 1st character is.</p>
 <p>(show imagediff.py script and show the result and captcha and all)</p>
 <p>make script to pack it up and send to server.</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#f92672">import</span> requests <span style="color:#66d9ef">as</span> re
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#f92672">import</span> requests <span style="color:#66d9ef">as</span> re
 </span></span><span style="display:flex;"><span><span style="color:#f92672">from</span> PIL <span style="color:#f92672">import</span> Image
 </span></span><span style="display:flex;"><span><span style="color:#f92672">import</span> base64
 </span></span><span style="display:flex;"><span><span style="color:#f92672">from</span> io <span style="color:#f92672">import</span> BytesIO

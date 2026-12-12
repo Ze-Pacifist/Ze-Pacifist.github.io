@@ -31,7 +31,7 @@
 
 
 
-<script defer language="javascript" type="text/javascript" src="/js/bundle.min.5991d603939a6d188be342b278a4555db90f163903158c623d2c39fde3d82cb3.js"></script>
+<script defer language="javascript" type="text/javascript" src="/js/bundle.min.d451ff92e80abc2a828eb9bb262e4db374bd4e954642f9245c54eec84bf690f3.js"></script>
 
 
 
@@ -118,13 +118,13 @@
 
 
 
-<meta name="generator" content="Hugo 0.147.3">
+<meta name="generator" content="Hugo 0.172.1">
 
 
     
     
 
-<link type="text/css" rel="stylesheet" href="/css/bundle.min.b5eaddd9a28696cdc8c031f4520174a4bdea465f9e0b47bb0ec6846a5bd100fc.css">
+<link type="text/css" rel="stylesheet" href="/css/bundle.min.cb07e71d6df1e9ac23937466ae0d1f2c24a179fffc3c35bd5f71c845e1968ac7.css">
 
 
     
@@ -474,7 +474,7 @@ powered by <a target="_blank" href="https://gohugo.io">Hugo</a> | themed with <a
 <p>Random default passwords like “password” or “password123” does not seem to work(No idea why) but checking the source of the webpage, we are greeted with an intriguing message in the comments.</p>
 <p><img src="https://cdn-images-1.medium.com/max/2000/1*kEVkPR-78D_VwGD3Ulih6g.png" alt=""></p>
 <p>This suggests the presence of a backup file which the admin forgot to remove and we can download it by navigating to /login.php.bak</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-php" data-lang="php"><span style="display:flex;"><span>    <span style="color:#f92672">&lt;?</span><span style="color:#a6e22e">php</span>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-php" data-lang="php"><span style="display:flex;"><span>    <span style="color:#f92672">&lt;?</span><span style="color:#a6e22e">php</span>
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">require_once</span>(<span style="color:#66d9ef">__DIR__</span>  <span style="color:#f92672">.</span> <span style="color:#e6db74">&#34;/config.php&#34;</span>);
 </span></span><span style="display:flex;"><span>
@@ -509,7 +509,8 @@ powered by <a target="_blank" href="https://gohugo.io">Hugo</a> | themed with <a
 <blockquote>
 <p>username-admin
 password-%
-flag-Hero{pwnQL_b4sic_0ne_129835}</p></blockquote>
+flag-Hero{pwnQL_b4sic_0ne_129835}</p>
+</blockquote>
 <h2 id="pwnql-2">PwnQL #2</h2>
 <p><img src="https://cdn-images-1.medium.com/max/2000/1*i7Dkab_iwY7GIhJgzKJSyg.png" alt=""></p>
 <p>Here, we are provided with the same login page but to get the flag, we have to extract the admin password. This was a pretty interesting challenge and if it was a normal SQL injection, it could be done using the “UNION SELECT” operator but in this case, the presence of wildcards- ‘%’ and ‘_’ with the “LIKE” operator makes it easy for us.</p>
@@ -519,7 +520,7 @@ flag-Hero{pwnQL_b4sic_0ne_129835}</p></blockquote>
 <p>We have to brute force each character to find the password and that can be done using two methods.</p>
 <p>If, for example, the password was “password”, using “p_________”(p and 9 ‘<em>’) will bypass the password. So will using “p%”. So we can either choose to replace each ‘</em>’ with a character or keep adding characters before the ‘%’ sign(pa%, pass% etc.) till we bypass login and finally find the password.</p>
 <p>I wrote the following python script to automate the process.</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-py" data-lang="py"><span style="display:flex;"><span>    <span style="color:#f92672">import</span> requests
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-py" data-lang="py"><span style="display:flex;"><span>    <span style="color:#f92672">import</span> requests
 </span></span><span style="display:flex;"><span>    <span style="color:#f92672">from</span> string <span style="color:#f92672">import</span> printable
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span>    printable <span style="color:#f92672">=</span> printable<span style="color:#f92672">.</span>replace(<span style="color:#e6db74">&#34;%&#34;</span>, <span style="color:#e6db74">&#39;&#39;</span>)
@@ -547,7 +548,8 @@ flag-Hero{pwnQL_b4sic_0ne_129835}</p></blockquote>
 <p><img src="https://cdn-images-1.medium.com/max/2000/1*LVl2pTow-N_D5Fo3lflvMw.png" alt=""></p>
 <p>We have successfully extracted the password- “s3cur3p@ss”</p>
 <blockquote>
-<p>Flag-Hero{s3cur3p@ss}</p></blockquote>
+<p>Flag-Hero{s3cur3p@ss}</p>
+</blockquote>
 <p>This was a very unique and awesome challenge. Props to the HeroCTF team for an amazing CTF.</p>
 <p>If you would like to read more about SQL wildcards, I recommend the following article:</p>
 <p><a href="https://www.w3schools.com/sql/sql_wildcards.asp" target="_blank">https://www.w3schools.com/sql/sql_wildcards.asp</a></p>
