@@ -31,7 +31,7 @@
 
 
 
-<script defer language="javascript" type="text/javascript" src="/js/bundle.min.5991d603939a6d188be342b278a4555db90f163903158c623d2c39fde3d82cb3.js"></script>
+<script defer language="javascript" type="text/javascript" src="/js/bundle.min.d451ff92e80abc2a828eb9bb262e4db374bd4e954642f9245c54eec84bf690f3.js"></script>
 
 
 
@@ -118,13 +118,13 @@
 
 
 
-<meta name="generator" content="Hugo 0.147.3">
+<meta name="generator" content="Hugo 0.172.1">
 
 
     
     
 
-<link type="text/css" rel="stylesheet" href="/css/bundle.min.b5eaddd9a28696cdc8c031f4520174a4bdea465f9e0b47bb0ec6846a5bd100fc.css">
+<link type="text/css" rel="stylesheet" href="/css/bundle.min.cb07e71d6df1e9ac23937466ae0d1f2c24a179fffc3c35bd5f71c845e1968ac7.css">
 
 
     
@@ -486,25 +486,25 @@ powered by <a target="_blank" href="https://gohugo.io">Hugo</a> | themed with <a
 <p>Download the confidential files from the S3 bucket.</p>
 <h3 id="solution">Solution</h3>
 <p>Start the scenario</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>cloudgoat create cloud_breach_s3
-</span></span></code></pre></div><p><img src="image.png" alt="create output">
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>cloudgoat create cloud_breach_s3
+</span></span></code></pre></div><p><img src="/posts/cloud-security-10/image.png" alt="create output">
 For this scenario, we are only given a targe EC2 ip address.
 Sending a curl request to the ip address gives us a 400 error with the following response content.
-<img src="image-1.png" alt="curl response">
+<img src="/posts/cloud-security-10/image-1.png" alt="curl response">
 <a href="https://hackingthe.cloud/aws/exploitation/ec2-metadata-ssrf/" target="_blank">EC2 metadata service</a> can be abused to retrieve IAM credentials and the server tells us to modify the host header. We can change the host header to the <a href="https://hackingthe.cloud/aws/general-knowledge/intro_metadata_service/" target="_blank">IMDS</a> ip address, ie 169.254.169.254, and see what response we get.
-<img src="image-2.png" alt="metadata response">
+<img src="/posts/cloud-security-10/image-2.png" alt="metadata response">
 This is the response usually seen from the internal metadata endpoint which means that the server is acting as a reverse proxy to send our request to the internal metadata service. We can abuse this to retrieve IAM credentials from the path <code>/latest/meta-data/iam/security-credentials/cg-banking-WAF-Role-cgidxhr53x2zso</code>
-<img src="image-3.png" alt="get iam creds">
+<img src="/posts/cloud-security-10/image-3.png" alt="get iam creds">
 Once we have configured the credentials we can see that we now have the assumed role of <code>cg-banking-WAF-Role-cgidxhr53x2zso</code>
-<img src="image-4.png" alt="caller identity"></p>
+<img src="/posts/cloud-security-10/image-4.png" alt="caller identity"></p>
 <p>Since out goal is to exfiltrate documents from S3, lets enumerate S3 buckets.
-<img src="image-5.png" alt="s3 ls">
+<img src="/posts/cloud-security-10/image-5.png" alt="s3 ls">
 There are 2 buckets <code>cg-cardholder-data-bucket-cgidxhr53x2zso</code> and <code>elasticbeanstalk-us-east-1-139343766080</code>
 Enumerating further, we discover sensitive information which we can download, hence achieving the scenario goal.</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>aws s3 sync s3://cg-cardholder-data-bucket-cgidxhr53x2zso ./temp-data --profile cloudbreach
-</span></span></code></pre></div><p><img src="image-6.png" alt="goal achieved"></p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>aws s3 sync s3://cg-cardholder-data-bucket-cgidxhr53x2zso ./temp-data --profile cloudbreach
+</span></span></code></pre></div><p><img src="/posts/cloud-security-10/image-6.png" alt="goal achieved"></p>
 <p>Stop the scenario</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>cloudgoat destroy cloud_breach_s3
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>cloudgoat destroy cloud_breach_s3
 </span></span></code></pre></div>
   
   

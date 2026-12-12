@@ -31,7 +31,7 @@
 
 
 
-<script defer language="javascript" type="text/javascript" src="/js/bundle.min.5991d603939a6d188be342b278a4555db90f163903158c623d2c39fde3d82cb3.js"></script>
+<script defer language="javascript" type="text/javascript" src="/js/bundle.min.d451ff92e80abc2a828eb9bb262e4db374bd4e954642f9245c54eec84bf690f3.js"></script>
 
 
 
@@ -118,13 +118,13 @@
 
 
 
-<meta name="generator" content="Hugo 0.147.3">
+<meta name="generator" content="Hugo 0.172.1">
 
 
     
     
 
-<link type="text/css" rel="stylesheet" href="/css/bundle.min.b5eaddd9a28696cdc8c031f4520174a4bdea465f9e0b47bb0ec6846a5bd100fc.css">
+<link type="text/css" rel="stylesheet" href="/css/bundle.min.cb07e71d6df1e9ac23937466ae0d1f2c24a179fffc3c35bd5f71c845e1968ac7.css">
 
 
     
@@ -499,14 +499,14 @@ powered by <a target="_blank" href="https://gohugo.io">Hugo</a> | themed with <a
 <p>Using the prototype pollution mentioned here(<a href="https://ctf.zeyu2001.com/2022/balsnctf-2022/2linenodejs" target="_blank">https://ctf.zeyu2001.com/2022/balsnctf-2022/2linenodejs</a>) we can basically “bind” one filename to another function.</p>
 <p>753 → 434</p>
 <p>and then 556 deletes require.cache</p>
-<p><img src="Final%20required%200202624e16424d07ab2aff396cc16a35/Untitled.png" alt="Untitled"></p>
+<p><img src="/posts/required-hxpctf2022/Final%20required%200202624e16424d07ab2aff396cc16a35/Untitled.png" alt="Untitled"></p>
 <p>require(’./753’) should not have worked but it does.</p>
-<p><img src="Final%20required%200202624e16424d07ab2aff396cc16a35/Untitled%201.png" alt="Untitled"></p>
+<p><img src="/posts/required-hxpctf2022/Final%20required%200202624e16424d07ab2aff396cc16a35/Untitled%201.png" alt="Untitled"></p>
 <p>This means that caching in require is not as simple as it seems.</p>
 <p>This led us to dive into the code to figure this out.</p>
 <h2 id="code-analysis">Code analysis</h2>
 <p><a href="https://github.com/nodejs/node/blob/beb0520af74ed20c3d48a1b4f6ca8a89664976c6/lib/internal/modules/cjs/loader.js#L1023" target="_blank">https://github.com/nodejs/node/blob/beb0520af74ed20c3d48a1b4f6ca8a89664976c6/lib/internal/modules/cjs/loader.js#L1023</a></p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-jsx" data-lang="jsx"><span style="display:flex;"><span><span style="color:#a6e22e">Module</span>.<span style="color:#a6e22e">prototype</span>.<span style="color:#a6e22e">require</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">function</span>(<span style="color:#a6e22e">id</span>) {
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-jsx" data-lang="jsx"><span style="display:flex;"><span><span style="color:#a6e22e">Module</span>.<span style="color:#a6e22e">prototype</span>.<span style="color:#a6e22e">require</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">function</span>(<span style="color:#a6e22e">id</span>) {
 </span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">validateString</span>(<span style="color:#a6e22e">id</span>, <span style="color:#e6db74">&#39;id&#39;</span>);
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">if</span> (<span style="color:#a6e22e">id</span> <span style="color:#f92672">===</span> <span style="color:#e6db74">&#39;&#39;</span>) {
 </span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">throw</span> <span style="color:#66d9ef">new</span> <span style="color:#a6e22e">ERR_INVALID_ARG_VALUE</span>(<span style="color:#e6db74">&#39;id&#39;</span>, <span style="color:#a6e22e">id</span>,
@@ -532,13 +532,13 @@ powered by <a target="_blank" href="https://gohugo.io">Hugo</a> | themed with <a
 <h3 id="cache-collisions">Cache collision’s</h3>
 <p>Now that we are introduced to all the major functions and cache’s involved here, lets take a look at how these interact with each other.</p>
 <p>The most basic case is when a file is require()’d for the first time. It does not exists in any cache. <code>Module._load</code> calls <code>Module._resolveFilename</code> and finally ends up in <code>module._findPath()</code></p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-jsx" data-lang="jsx"><span style="display:flex;"><span><span style="color:#66d9ef">if</span> (<span style="color:#a6e22e">filename</span>) {
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-jsx" data-lang="jsx"><span style="display:flex;"><span><span style="color:#66d9ef">if</span> (<span style="color:#a6e22e">filename</span>) {
 </span></span><span style="display:flex;"><span>      <span style="color:#a6e22e">Module</span>.<span style="color:#a6e22e">_pathCache</span>[<span style="color:#a6e22e">cacheKey</span>] <span style="color:#f92672">=</span> <span style="color:#a6e22e">filename</span>;
 </span></span><span style="display:flex;"><span>      <span style="color:#66d9ef">return</span> <span style="color:#a6e22e">filename</span>;
 </span></span><span style="display:flex;"><span>    }
 </span></span></code></pre></div><p>This not only returns the filename if it is successfully loaded in file system but also adds it to <code>_pathCache</code>. This is returned to <a href="https://github.com/nodejs/node/blob/beb0520af74ed20c3d48a1b4f6ca8a89664976c6/lib/internal/modules/cjs/loader.js#L951" target="_blank">https://github.com/nodejs/node/blob/beb0520af74ed20c3d48a1b4f6ca8a89664976c6/lib/internal/modules/cjs/loader.js#L951</a> here which is then returned to <a href="https://github.com/nodejs/node/blob/beb0520af74ed20c3d48a1b4f6ca8a89664976c6/lib/internal/modules/cjs/loader.js#L811" target="_blank">https://github.com/nodejs/node/blob/beb0520af74ed20c3d48a1b4f6ca8a89664976c6/lib/internal/modules/cjs/loader.js#L811</a>.</p>
 <p>Here it is checked if “filename” is in require.cache. If not, it is <code>require.cache[filename]=module</code> is added and relativeResolveCache[relResolveCacheIdentifier]=filename. is also set.</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-jsx" data-lang="jsx"><span style="display:flex;"><span><span style="color:#a6e22e">Module</span>.<span style="color:#a6e22e">_cache</span>[<span style="color:#a6e22e">filename</span>] <span style="color:#f92672">=</span> <span style="color:#a6e22e">module</span>;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-jsx" data-lang="jsx"><span style="display:flex;"><span><span style="color:#a6e22e">Module</span>.<span style="color:#a6e22e">_cache</span>[<span style="color:#a6e22e">filename</span>] <span style="color:#f92672">=</span> <span style="color:#a6e22e">module</span>;
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">if</span> (<span style="color:#a6e22e">parent</span> <span style="color:#f92672">!==</span> <span style="color:#66d9ef">undefined</span>) {
 </span></span><span style="display:flex;"><span>    <span style="color:#a6e22e">relativeResolveCache</span>[<span style="color:#a6e22e">relResolveCacheIdentifier</span>] <span style="color:#f92672">=</span> <span style="color:#a6e22e">filename</span>;
 </span></span><span style="display:flex;"><span>  }
@@ -552,7 +552,7 @@ powered by <a target="_blank" href="https://gohugo.io">Hugo</a> | themed with <a
 <hr>
 <p>Now onto the more complicated parts 🙂</p>
 <p>With the prototype pollution mentioned earlier, it is possible to map one file to another.</p>
-<p><img src="Final%20required%200202624e16424d07ab2aff396cc16a35/Untitled%202.png" alt="Untitled"></p>
+<p><img src="/posts/required-hxpctf2022/Final%20required%200202624e16424d07ab2aff396cc16a35/Untitled%202.png" alt="Untitled"></p>
 <p>For the above example, assume 753 or 434 has not been added to any of the cache’s before.</p>
 <p>When the file 28.js is called with first parameter as 753 and second parameter as 434 is called,</p>
 <p>prototype pollution object is created in 289.js and within 28.js there is a call to require(i) which is <code>require('./753')</code> .</p>
@@ -566,7 +566,7 @@ powered by <a target="_blank" href="https://gohugo.io">Hugo</a> | themed with <a
 <hr>
 <p>Looking at the bigger picture, we can conclude that relativeResolveCache+require.cache has the highest priority, then comes the prototype, then the _pathCache and finally the actual file.</p>
 <p>The way the cache works can be simulated using python using the following (ugly) code and it will spit out the files loaded/the operations called in correct order along with correct arguments.</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-python" data-lang="python"><span style="display:flex;"><span>f<span style="color:#f92672">=</span>open(<span style="color:#e6db74">&#39;required.js&#39;</span>,<span style="color:#e6db74">&#39;r&#39;</span>)
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span>f<span style="color:#f92672">=</span>open(<span style="color:#e6db74">&#39;required.js&#39;</span>,<span style="color:#e6db74">&#39;r&#39;</span>)
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span>x<span style="color:#f92672">=</span>f<span style="color:#f92672">.</span>read()<span style="color:#f92672">.</span>split(<span style="color:#e6db74">&#39;</span><span style="color:#ae81ff">\n</span><span style="color:#e6db74">&#39;</span>)
 </span></span><span style="display:flex;"><span>
