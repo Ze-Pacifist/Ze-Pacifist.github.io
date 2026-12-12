@@ -1,0 +1,30 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>QA running</title>
+<style>body{font:12px monospace;margin:4px}table{border-collapse:collapse}td,th{border:1px solid #999;padding:1px 3px}.bad{background:#f88}.ok{background:#bfb}#frames{position:absolute;left:-5000px;top:0}iframe{height:800px;border:0}</style></head><body>
+<div id="sum">running…</div><table id="t"><tr><th>build</th><th>page</th><th>w</th><th>mode</th><th>pageOv</th><th>contOv</th><th>contRight</th><th>over</th><th>pre/scroll</th><th>toc</th><th>errors</th></tr></table><div id="frames"></div>
+<script>
+var builds=(new URLSearchParams(location.search).get('builds')||'docs').split(',');
+var pages=['','posts/','about/','tags/xss/','404.html','posts/requirednotes-bi0sctf2024/','posts/smileyctf-2025/','posts/themission-nahamcon2025ctf/','posts/uiuctf-2025/','posts/cloud-security-11/','posts/r3ctf-2025/','posts/midnight-sun2025/'];
+var base=location.href.replace(/qa\.html.*$/,'');
+var combos=[];
+[400,500,600,700,768,800,1280,1700].forEach(function(w){['normal','slop'].forEach(function(m){combos.push([w,m,'light'])})});
+[500,700,1280].forEach(function(w){['normal','slop'].forEach(function(m){combos.push([w,m,'dark'])})});
+var fails=0,rows=0;
+function setMode(m,th){localStorage.setItem('slop-mode',m=='slop'?'on':'off');localStorage.setItem('theme',th);}
+function loadOne(build,page,w){return new Promise(function(res){var f=document.createElement('iframe');f.style.width=w+'px';var t0=Date.now(),done=false;
+ f.src=base+build+'/'+page+(page.endsWith('.html')?'':'index.html');
+ document.getElementById('frames').appendChild(f);
+ var iv=setInterval(function(){var q=null;try{q=f.contentWindow.__qaReady&&f.contentWindow.__qa}catch(e){}
+  if(q||Date.now()-t0>15000){clearInterval(iv);f.remove();res(q||{timeout:true});}},200);});}
+async function run(){for(const b of builds){for(const c of combos){setMode(c[1],c[2]);
+ const rs=await Promise.all(pages.map(p=>loadOne(b,p,c[0])));
+ rs.forEach(function(q,i){var p=pages[i]||'home';var bad=q.timeout||q.errs.length||q.pageOverflow>1||q.contOverflow>1||q.contRight>1||q.over>0||(c[1]=='slop')!=q.slop||(c[2]=='dark')!=q.dark;
+  if(bad)fails++;rows++;
+  var tr=document.createElement('tr');tr.className=bad?'bad':'ok';
+  tr.innerHTML='<td>'+b+'</td><td>'+p+'</td><td>'+c[0]+'</td><td>'+c[1]+'/'+c[2]+'</td><td>'+q.pageOverflow+'</td><td>'+q.contOverflow+'</td><td>'+q.contRight+'</td><td>'+q.over+' '+(q.overList||'')+'</td><td>'+q.pre+'/'+q.scrollingPre+'</td><td>'+(q.tocVisible?'shown '+q.tocActive:'-')+'</td><td>'+(q.timeout?'TIMEOUT':(q.errs||[]).join(' | '))+'</td>';
+  document.getElementById('t').appendChild(tr);});
+ document.getElementById('sum').textContent='running '+rows+' rows, '+fails+' failing';}
+}
+ localStorage.setItem('slop-mode','off');localStorage.setItem('theme','light');
+ document.getElementById('sum').textContent='DONE '+rows+' rows, '+fails+' failing';document.title='QA DONE rows='+rows+' fails='+fails;}
+run();
+</script></body></html>
