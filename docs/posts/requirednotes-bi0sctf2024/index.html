@@ -31,7 +31,7 @@
 
 
 
-<script defer language="javascript" type="text/javascript" src="/js/bundle.min.d451ff92e80abc2a828eb9bb262e4db374bd4e954642f9245c54eec84bf690f3.js"></script>
+<script defer language="javascript" type="text/javascript" src="/js/bundle.min.852feb3a1dc43af80c082c39aa7d364c1c49abd7e2c9e69992bbe728e5086262.js"></script>
 
 
 
@@ -124,7 +124,7 @@
     
     
 
-<link type="text/css" rel="stylesheet" href="/css/bundle.min.cb07e71d6df1e9ac23937466ae0d1f2c24a179fffc3c35bd5f71c845e1968ac7.css">
+<link type="text/css" rel="stylesheet" href="/css/bundle.min.6f05c0f09107106a97f285317d97f08d41e2ed5f427379a7babddeb599f30cf3.css">
 
 
     
@@ -537,7 +537,6 @@ Download files from: <a href="https://github.com/teambi0s/bi0sCTF/tree/main/2024
 </span></span><span style="display:flex;"><span>...
 </span></span></code></pre></div><p>Problem number 1 is that unlike typical XSS challenges where admin bot visits a url with attacker content, here the bot only vists a pre-set url. The content of Healthcheck note is not under our control. Or is it?
 Problem number 2 is that javascript execution is disabled.</p>
-<!-- raw HTML omitted -->
 <p>Lets tackle problem number 2 first. Looking closer at the /search endpoint, we can discover a leak oracle.</p>
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a6e22e">app</span>.<span style="color:#a6e22e">get</span>(<span style="color:#e6db74">&#39;/search/:noteId&#39;</span>, (<span style="color:#a6e22e">req</span>, <span style="color:#a6e22e">res</span>) =&gt; {
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">const</span> <span style="color:#a6e22e">noteId</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">req</span>.<span style="color:#a6e22e">params</span>.<span style="color:#a6e22e">noteId</span>;
@@ -573,7 +572,6 @@ Problem number 2 is that javascript execution is disabled.</p>
 </span></span></code></pre></div><p>The search endpoint is only accessible by localhost.
 Hence we need to find a way to make use of the admin bot to utilize the oracle in <code>/search</code> endpoint to leak flag note id.</p>
 <hr>
-<!-- raw HTML omitted -->
 <p>The challenge uses protobufjs 7.2.3 which has a prototype pollution CVE <a href="https://www.code-intelligence.com/blog/cve-protobufjs-prototype-pollution-cve-2023-36665" target="_blank">https://www.code-intelligence.com/blog/cve-protobufjs-prototype-pollution-cve-2023-36665</a>
 Calling protobuf.parse() with attacker controlled schema is possible due to the file write to settings.proto in the <code>/customise</code> endpoint</p>
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#66d9ef">const</span> { <span style="color:#a6e22e">data</span> } <span style="color:#f92672">=</span> <span style="color:#a6e22e">req</span>.<span style="color:#a6e22e">body</span>;
@@ -605,8 +603,7 @@ Calling protobuf.parse() with attacker controlled schema is possible due to the 
 </span></span><span style="display:flex;"><span>    <span style="color:#a6e22e">Note</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">root</span>.<span style="color:#a6e22e">lookupType</span>(<span style="color:#e6db74">&#39;Note&#39;</span>);
 </span></span><span style="display:flex;"><span>    <span style="color:#a6e22e">errMsg</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">Note</span>.<span style="color:#a6e22e">verify</span>(<span style="color:#a6e22e">requestBody</span>);
 </span></span><span style="display:flex;"><span>...
-</span></span></code></pre></div><!-- raw HTML omitted -->
-<p>Now that we have prototype pollution, we can make use of that to pollute some properties that will load an attacker note instead of Healthcheck note when admin bot visits.</p>
+</span></span></code></pre></div><p>Now that we have prototype pollution, we can make use of that to pollute some properties that will load an attacker note instead of Healthcheck note when admin bot visits.</p>
 <p>One such gadget can be seen in  nodejs require function. <a href="https://github.com/nodejs/node/blob/v20.2.0/lib/internal/modules/cjs/loader.js#L529" target="_blank">https://github.com/nodejs/node/blob/v20.2.0/lib/internal/modules/cjs/loader.js#L529</a> which lets us use <code>__proto__.path</code>, <code>__proto__.data.name</code> and <code>__proto__.data.exports</code> to load a &ldquo;malicious&rdquo; module/file specified in exports whenever require(&rsquo;name&rsquo;) is called.</p>
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span>...
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">function</span> <span style="color:#a6e22e">trySelf</span>(<span style="color:#a6e22e">parentPath</span>, <span style="color:#a6e22e">request</span>) {
