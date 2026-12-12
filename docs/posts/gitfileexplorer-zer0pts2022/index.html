@@ -1,7 +1,20 @@
 <!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en-us" lang="en-us">
 <head>
-    
+    <script>
+ 
+(function(){var errs=[];window.addEventListener('error',function(e){if(e.message)errs.push(e.message)});
+window.addEventListener('unhandledrejection',function(e){errs.push('rejection: '+(e.reason&&e.reason.message||e.reason))});
+window.__qaReady=false;
+window.addEventListener('load',function(){setTimeout(function(){
+var d=document.documentElement,w=d.clientWidth,over=[];
+var cont=document.querySelector('.container.content');
+document.querySelectorAll('.content *').forEach(function(el){if(el.closest('pre')||el.closest('.slop-only')||el.closest('[aria-hidden=true]'))return;var r=el.getBoundingClientRect();if(r.width&&r.right>w+1)over.push(el.tagName+(el.className&&typeof el.className=='string'?'.'+el.className.split(' ')[0]:''))});
+var pres=[].slice.call(document.querySelectorAll('.content pre')),sp=pres.filter(function(p){return p.scrollWidth>p.clientWidth+1}).length;
+window.__qa={pageOverflow:d.scrollWidth-d.clientWidth,contOverflow:cont?cont.scrollWidth-cont.clientWidth:0,contRight:cont?Math.round(cont.getBoundingClientRect().right-w):0,over:over.length,overList:over.slice(0,4).join(' '),pre:pres.length,scrollingPre:sp,errs:errs.slice(),slop:d.classList.contains('slop'),dark:document.body.classList.contains('dark-theme'),tocVisible:!!(document.querySelector('.article-toc')&&getComputedStyle(document.querySelector('.article-toc')).display!='none'),tocActive:document.querySelectorAll('#TableOfContents li.active').length};
+window.__qaReady=true;},1200)});})();
+</script>
+
 <script>
 (function () {
     try {
@@ -31,11 +44,11 @@
 
 
 
-<script defer language="javascript" type="text/javascript" src="/js/bundle.min.852feb3a1dc43af80c082c39aa7d364c1c49abd7e2c9e69992bbe728e5086262.js"></script>
+<script defer language="javascript" type="text/javascript" src="/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/js/bundle.min.852feb3a1dc43af80c082c39aa7d364c1c49abd7e2c9e69992bbe728e5086262.js"></script>
 
 
 
-<script defer src="/js/slop.min.0711734db5a8fb16c7b2686eead28a89be7f3be29afc1a2f5768d3808b1d0c69.js"></script>
+<script defer src="/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/js/slop.min.0711734db5a8fb16c7b2686eead28a89be7f3be29afc1a2f5768d3808b1d0c69.js"></script>
 
 
 
@@ -85,17 +98,17 @@
 <meta name="twitter:description" content="" />
 
 
-<base href="/posts/gitfileexplorer-zer0pts2022/" />
-<link rel="canonical" href="/posts/gitfileexplorer-zer0pts2022/" itemprop="url" />
-<meta name="url" content="/posts/gitfileexplorer-zer0pts2022/" />
-<meta name="twitter:url" content="/posts/gitfileexplorer-zer0pts2022/" />
-<meta property="og:url" content="/posts/gitfileexplorer-zer0pts2022/" />
+<base href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/gitfileexplorer-zer0pts2022/" />
+<link rel="canonical" href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/gitfileexplorer-zer0pts2022/" itemprop="url" />
+<meta name="url" content="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/gitfileexplorer-zer0pts2022/" />
+<meta name="twitter:url" content="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/gitfileexplorer-zer0pts2022/" />
+<meta property="og:url" content="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/gitfileexplorer-zer0pts2022/" />
 
 
 <meta property="og:updated_time" content="2022-03-22T13:40:25Z" />
 
 
-<link rel="sitemap" type="application/xml" title="Sitemap" href='/sitemap.xml' />
+<link rel="sitemap" type="application/xml" title="Sitemap" href='https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/sitemap.xml' />
 
 <meta name="robots" content="index,follow" />
 <meta name="googlebot" content="index,follow" />
@@ -124,7 +137,7 @@
     
     
 
-<link type="text/css" rel="stylesheet" href="/css/bundle.min.6f05c0f09107106a97f285317d97f08d41e2ed5f427379a7babddeb599f30cf3.css">
+<link type="text/css" rel="stylesheet" href="/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/css/bundle.min.6f05c0f09107106a97f285317d97f08d41e2ed5f427379a7babddeb599f30cf3.css">
 
 
     
@@ -196,12 +209,12 @@
         <div class="sidebar-about">
     <h1 class="brand">
         
-            <a href="/">
+            <a href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/">
                 <img src="/images/avatar.jpg" alt="brand image">
             </a>
         
         
-            <a href="/">
+            <a href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/">
                 <h1>ZePacifist&#39;s Blog</h1>
             </a>
         
@@ -298,15 +311,15 @@
                         </li>
                         
                             <li class="bullet">
-                                <a href="/posts/cloud-security-11/">Hands on Cloud Pentesting: 11 - Cloudgoat ec2_ssrf</a>
+                                <a href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/cloud-security-11/">Hands on Cloud Pentesting: 11 - Cloudgoat ec2_ssrf</a>
                             </li>
                         
                             <li class="bullet">
-                                <a href="/posts/uiuctf-2025/">UIUCTF 2025 - Shipping Bay, Upload, Upload, and Away</a>
+                                <a href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/uiuctf-2025/">UIUCTF 2025 - Shipping Bay, Upload, Upload, and Away</a>
                             </li>
                         
                             <li class="bullet">
-                                <a href="/posts/cloud-security-10/">Hands on Cloud Pentesting: 10 - Cloudgoat cloud_breach_s3</a>
+                                <a href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/cloud-security-10/">Hands on Cloud Pentesting: 10 - Cloudgoat cloud_breach_s3</a>
                             </li>
                         
                     
@@ -430,7 +443,7 @@ powered by <a target="_blank" href="https://gohugo.io">Hugo</a> | themed with <a
 <div class="post">
   <div class="info">
   <h1 class="post-title">
-    <a href="/posts/gitfileexplorer-zer0pts2022/">Gitfile Explorer - Zer0pts 2022</a>
+    <a href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/gitfileexplorer-zer0pts2022/">Gitfile Explorer - Zer0pts 2022</a>
   </h1>
 
   <div class="headline">
@@ -455,15 +468,15 @@ powered by <a target="_blank" href="https://gohugo.io">Hugo</a> | themed with <a
     <ul class="tags">
       
       <li class="tag-web">
-        <a href="/tags/web">web</a>
+        <a href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/tags/web">web</a>
       </li>
       
       <li class="tag-php">
-        <a href="/tags/php">php</a>
+        <a href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/tags/php">php</a>
       </li>
       
       <li class="tag-notes">
-        <a href="/tags/notes">notes</a>
+        <a href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/tags/notes">notes</a>
       </li>
       
     </ul>
@@ -489,7 +502,7 @@ powered by <a target="_blank" href="https://gohugo.io">Hugo</a> | themed with <a
 <p>preg match can be bypassed easily&hellip;.</p>
 <p>only expects http(any characters)//(any characters with github somewhere).</p>
 <p>http: can be used with filegetcontents to make http requests but since the “:” is not looked for in regex, we can not use the colon.</p>
-<p><img src="/posts/gitfileexplorer-zer0pts2022/Gitfile%20Explorer%20ae340244ddd34781af7fd9c9c93856f7/Untitled.png" alt="Untitled"></p>
+<p><img src="/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/gitfileexplorer-zer0pts2022/Gitfile%20Explorer%20ae340244ddd34781af7fd9c9c93856f7/Untitled.png" alt="Untitled"></p>
 <p>^before</p>
 <p><code>http//githubrandomstuff.com/../../../../../../../../etc/passwd</code>
 ^after</p>
@@ -501,11 +514,11 @@ powered by <a target="_blank" href="https://gohugo.io">Hugo</a> | themed with <a
 <div class="footer">
     
 	    
-            <a class="previous-post" href="/posts/rerecaptcha-utctf2022/?ref=footer"><span style="font-weight:bold;">« Previous</span><br>Rerecaptcha - Utctf 2022</a>
+            <a class="previous-post" href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/rerecaptcha-utctf2022/?ref=footer"><span style="font-weight:bold;">« Previous</span><br>Rerecaptcha - Utctf 2022</a>
         
 	    
             <div class="next-post">
-                <a href="/posts/memodrive-linectf2022/?ref=footer"><span style="font-weight:bold;">Next »</span><br>Memo Drive - Linectf 2022</a>
+                <a href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/memodrive-linectf2022/?ref=footer"><span style="font-weight:bold;">Next »</span><br>Memo Drive - Linectf 2022</a>
             </div>
         
     

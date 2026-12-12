@@ -1,7 +1,20 @@
 <!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en-us" lang="en-us">
 <head>
-    
+    <script>
+ 
+(function(){var errs=[];window.addEventListener('error',function(e){if(e.message)errs.push(e.message)});
+window.addEventListener('unhandledrejection',function(e){errs.push('rejection: '+(e.reason&&e.reason.message||e.reason))});
+window.__qaReady=false;
+window.addEventListener('load',function(){setTimeout(function(){
+var d=document.documentElement,w=d.clientWidth,over=[];
+var cont=document.querySelector('.container.content');
+document.querySelectorAll('.content *').forEach(function(el){if(el.closest('pre')||el.closest('.slop-only')||el.closest('[aria-hidden=true]'))return;var r=el.getBoundingClientRect();if(r.width&&r.right>w+1)over.push(el.tagName+(el.className&&typeof el.className=='string'?'.'+el.className.split(' ')[0]:''))});
+var pres=[].slice.call(document.querySelectorAll('.content pre')),sp=pres.filter(function(p){return p.scrollWidth>p.clientWidth+1}).length;
+window.__qa={pageOverflow:d.scrollWidth-d.clientWidth,contOverflow:cont?cont.scrollWidth-cont.clientWidth:0,contRight:cont?Math.round(cont.getBoundingClientRect().right-w):0,over:over.length,overList:over.slice(0,4).join(' '),pre:pres.length,scrollingPre:sp,errs:errs.slice(),slop:d.classList.contains('slop'),dark:document.body.classList.contains('dark-theme'),tocVisible:!!(document.querySelector('.article-toc')&&getComputedStyle(document.querySelector('.article-toc')).display!='none'),tocActive:document.querySelectorAll('#TableOfContents li.active').length};
+window.__qaReady=true;},1200)});})();
+</script>
+
 <script>
 (function () {
     try {
@@ -31,11 +44,11 @@
 
 
 
-<script defer language="javascript" type="text/javascript" src="/js/bundle.min.852feb3a1dc43af80c082c39aa7d364c1c49abd7e2c9e69992bbe728e5086262.js"></script>
+<script defer language="javascript" type="text/javascript" src="/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/js/bundle.min.852feb3a1dc43af80c082c39aa7d364c1c49abd7e2c9e69992bbe728e5086262.js"></script>
 
 
 
-<script defer src="/js/slop.min.0711734db5a8fb16c7b2686eead28a89be7f3be29afc1a2f5768d3808b1d0c69.js"></script>
+<script defer src="/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/js/slop.min.0711734db5a8fb16c7b2686eead28a89be7f3be29afc1a2f5768d3808b1d0c69.js"></script>
 
 
 
@@ -85,17 +98,17 @@
 <meta name="twitter:description" content="" />
 
 
-<base href="/posts/uiuctf-2025/" />
-<link rel="canonical" href="/posts/uiuctf-2025/" itemprop="url" />
-<meta name="url" content="/posts/uiuctf-2025/" />
-<meta name="twitter:url" content="/posts/uiuctf-2025/" />
-<meta property="og:url" content="/posts/uiuctf-2025/" />
+<base href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/uiuctf-2025/" />
+<link rel="canonical" href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/uiuctf-2025/" itemprop="url" />
+<meta name="url" content="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/uiuctf-2025/" />
+<meta name="twitter:url" content="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/uiuctf-2025/" />
+<meta property="og:url" content="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/uiuctf-2025/" />
 
 
 <meta property="og:updated_time" content="2025-07-28T20:31:18&#43;05:30" />
 
 
-<link rel="sitemap" type="application/xml" title="Sitemap" href='/sitemap.xml' />
+<link rel="sitemap" type="application/xml" title="Sitemap" href='https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/sitemap.xml' />
 
 <meta name="robots" content="index,follow" />
 <meta name="googlebot" content="index,follow" />
@@ -124,7 +137,7 @@
     
     
 
-<link type="text/css" rel="stylesheet" href="/css/bundle.min.6f05c0f09107106a97f285317d97f08d41e2ed5f427379a7babddeb599f30cf3.css">
+<link type="text/css" rel="stylesheet" href="/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/css/bundle.min.6f05c0f09107106a97f285317d97f08d41e2ed5f427379a7babddeb599f30cf3.css">
 
 
     
@@ -196,12 +209,12 @@
         <div class="sidebar-about">
     <h1 class="brand">
         
-            <a href="/">
+            <a href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/">
                 <img src="/images/avatar.jpg" alt="brand image">
             </a>
         
         
-            <a href="/">
+            <a href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/">
                 <h1>ZePacifist&#39;s Blog</h1>
             </a>
         
@@ -298,15 +311,15 @@
                         </li>
                         
                             <li class="bullet">
-                                <a href="/posts/cloud-security-11/">Hands on Cloud Pentesting: 11 - Cloudgoat ec2_ssrf</a>
+                                <a href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/cloud-security-11/">Hands on Cloud Pentesting: 11 - Cloudgoat ec2_ssrf</a>
                             </li>
                         
                             <li class="bullet">
-                                <a href="/posts/uiuctf-2025/">UIUCTF 2025 - Shipping Bay, Upload, Upload, and Away</a>
+                                <a href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/uiuctf-2025/">UIUCTF 2025 - Shipping Bay, Upload, Upload, and Away</a>
                             </li>
                         
                             <li class="bullet">
-                                <a href="/posts/cloud-security-10/">Hands on Cloud Pentesting: 10 - Cloudgoat cloud_breach_s3</a>
+                                <a href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/cloud-security-10/">Hands on Cloud Pentesting: 10 - Cloudgoat cloud_breach_s3</a>
                             </li>
                         
                     
@@ -430,7 +443,7 @@ powered by <a target="_blank" href="https://gohugo.io">Hugo</a> | themed with <a
 <div class="post">
   <div class="info">
   <h1 class="post-title">
-    <a href="/posts/uiuctf-2025/">UIUCTF 2025 - Shipping Bay, Upload, Upload, and Away</a>
+    <a href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/uiuctf-2025/">UIUCTF 2025 - Shipping Bay, Upload, Upload, and Away</a>
   </h1>
 
   <div class="headline">
@@ -455,11 +468,11 @@ powered by <a target="_blank" href="https://gohugo.io">Hugo</a> | themed with <a
     <ul class="tags">
       
       <li class="tag-web">
-        <a href="/tags/web">web</a>
+        <a href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/tags/web">web</a>
       </li>
       
       <li class="tag-Idontknowwhatimdoingplssendhelp">
-        <a href="/tags/idontknowwhatimdoingplssendhelp">Idontknowwhatimdoingplssendhelp</a>
+        <a href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/tags/idontknowwhatimdoingplssendhelp">Idontknowwhatimdoingplssendhelp</a>
       </li>
       
     </ul>
@@ -585,7 +598,7 @@ powered by <a target="_blank" href="https://gohugo.io">Hugo</a> | themed with <a
 <p>To get the flag we simply have to send a payload which python server process into json <code>{&quot;supply_type&quot;:&quot;flag&quot;}</code> and sends to the go binary. Alas, its not so simple - the following part of the python code checks whether <code>supply_type</code> is in the json keys of the data it converted from formdata to json and if so, will return 400 bad request.</p>
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-py" data-lang="py"><span style="display:flex;"><span><span style="color:#66d9ef">if</span> shipment_data[<span style="color:#e6db74">&#39;supply_type&#39;</span>] <span style="color:#f92672">==</span> <span style="color:#e6db74">&#34;flag&#34;</span>:
 </span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">return</span> <span style="color:#e6db74">&#34;Error: Invalid supply type&#34;</span>, <span style="color:#ae81ff">400</span>
-</span></span></code></pre></div><p><img src="/posts/uiuctf-2025/image.png" alt="bad request"></p>
+</span></span></code></pre></div><p><img src="/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/uiuctf-2025/image.png" alt="bad request"></p>
 <p>The first path I explored relied on the fact that <code>encoding/json</code> unmarshal function <a href="https://pkg.go.dev/encoding/json#Unmarshal" target="_blank">accepts case-insensitive matches</a>.</p>
 <blockquote>
 <p>To unmarshal JSON into a struct, Unmarshal matches incoming object keys to the keys used by Marshal (either the struct field name or its tag), preferring an exact match but also accepting a case-insensitive match.</p>
@@ -605,7 +618,7 @@ powered by <a target="_blank" href="https://gohugo.io">Hugo</a> | themed with <a
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>curl -X POST http://localhost:8000/create_shipment <span style="color:#ae81ff">\
 </span></span></span><span style="display:flex;"><span>  -d <span style="color:#e6db74">&#39;supply_type=notflag&#39;</span> <span style="color:#ae81ff">\
 </span></span></span><span style="display:flex;"><span>  -d <span style="color:#e6db74">&#39;ſupply_type=flag&#39;</span>
-</span></span></code></pre></div><p><img src="/posts/uiuctf-2025/image-1.png" alt="got flag">
+</span></span></code></pre></div><p><img src="/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/uiuctf-2025/image-1.png" alt="got flag">
 Run the curl with remote url and we get the flag.</p>
 <blockquote>
 <p>Flag = uiuctf{maybe_we_should_check_schemas_8e229f}</p>
@@ -775,11 +788,11 @@ Ok, so why does it work?</p>
 </span></span></code></pre></div><p>This is what started the entire chain of thought.</p>
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-ts" data-lang="ts"><span style="display:flex;"><span><span style="color:#66d9ef">const</span> <span style="color:#a6e22e">x</span>: <span style="color:#66d9ef">never</span> <span style="color:#f92672">=</span> <span style="color:#a6e22e">flag</span>;
 </span></span></code></pre></div><p>This is a type assignment that will cause a compile-time error because the flag is of type <code>string</code> and not <code>never</code>.
-<img src="/posts/uiuctf-2025/image-2.png" alt="flag in error">
+<img src="/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/uiuctf-2025/image-2.png" alt="flag in error">
 When we upload this to the server, this is the error we get. Ok but how do we extract the flag?</p>
 <p>This is where the <code>filecount</code> variable comes into play. Basically, after we uploaded the above file which caused an error if we check filecount, we can see that it is 1. But then if we upload another file which does not cause an error, something like the following, we can observe that the filecount goes back to 0.
-<img src="/posts/uiuctf-2025/image-5.png" alt="upload no error">
-<img src="/posts/uiuctf-2025/image-4.png" alt="filecount 0">
+<img src="/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/uiuctf-2025/image-5.png" alt="upload no error">
+<img src="/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/uiuctf-2025/image-4.png" alt="filecount 0">
 This happens because nodemon restarts index.js since a change is detected and this resets the <code>flagcount</code> variable to 0.</p>
 <p>Now that we have an oracle, all that&rsquo;s left to do is bruteforce the flag character by character to help with that, we can make use of <a href="https://www.typescriptlang.org/docs/handbook/2/template-literal-types.html" target="_blank">Template Literal Types</a> in typescript.
 The following payload I found on <a href="https://discord.com/channels/722150434566963293/1398866105149296771/1399343614689280062" target="_blank">discord</a> is easier to understand.</p>
@@ -801,11 +814,11 @@ The following payload I found on <a href="https://discord.com/channels/722150434
 <div class="footer">
     
 	    
-            <a class="previous-post" href="/posts/cloud-security-10/?ref=footer"><span style="font-weight:bold;">« Previous</span><br>Hands on Cloud Pentesting: 10 - Cloudgoat...</a>
+            <a class="previous-post" href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/cloud-security-10/?ref=footer"><span style="font-weight:bold;">« Previous</span><br>Hands on Cloud Pentesting: 10 - Cloudgoat...</a>
         
 	    
             <div class="next-post">
-                <a href="/posts/cloud-security-11/?ref=footer"><span style="font-weight:bold;">Next »</span><br>Hands on Cloud Pentesting: 11 - Cloudgoat ec2_ssrf</a>
+                <a href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/cloud-security-11/?ref=footer"><span style="font-weight:bold;">Next »</span><br>Hands on Cloud Pentesting: 11 - Cloudgoat ec2_ssrf</a>
             </div>
         
     

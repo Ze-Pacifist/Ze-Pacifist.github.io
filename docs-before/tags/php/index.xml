@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Php on </title>
+		<link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs-before/tags/php/</link>
+		<description>Recent content in Php on </description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 05 Jul 2025 13:06:03 +0530</lastBuildDate>
+		
+			<atom:link href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs-before/tags/php/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>R3CTF 2025 - Evalgelist, Silent Profit</title>
+				<link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs-before/posts/r3ctf-2025/</link>
+				<pubDate>Sat, 05 Jul 2025 13:06:03 +0530</pubDate>
+				<guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs-before/posts/r3ctf-2025/</guid>
+				<description>&lt;p&gt;&lt;strong&gt;tl;dr&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Writeup for &amp;ldquo;Evalgelist&amp;rdquo; and &amp;ldquo;Silent Profit&amp;rdquo; from R3CTF 2025&lt;/li&gt;&#xA;&lt;li&gt;Evalgelist - PHP eval filter bypass using &lt;code&gt;include&lt;/code&gt; and heredoc string.&lt;/li&gt;&#xA;&lt;li&gt;Silent Profit - XSS through PHP unserialize error - Creation of dynamic property Exception.&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>Gitfile Explorer - Zer0pts 2022</title>
+				<link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs-before/posts/gitfileexplorer-zer0pts2022/</link>
+				<pubDate>Tue, 22 Mar 2022 13:40:25 +0000</pubDate>
+				<guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs-before/posts/gitfileexplorer-zer0pts2022/</guid>
+				<description>&lt;p&gt;&lt;strong&gt;tl;dr&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Bypass preg_match, read flag&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,7 +1,20 @@
 <!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en-us" lang="en-us">
 <head>
-    
+    <script>
+ 
+(function(){var errs=[];window.addEventListener('error',function(e){if(e.message)errs.push(e.message)});
+window.addEventListener('unhandledrejection',function(e){errs.push('rejection: '+(e.reason&&e.reason.message||e.reason))});
+window.__qaReady=false;
+window.addEventListener('load',function(){setTimeout(function(){
+var d=document.documentElement,w=d.clientWidth,over=[];
+var cont=document.querySelector('.container.content');
+document.querySelectorAll('.content *').forEach(function(el){if(el.closest('pre')||el.closest('.slop-only')||el.closest('[aria-hidden=true]'))return;var r=el.getBoundingClientRect();if(r.width&&r.right>w+1)over.push(el.tagName+(el.className&&typeof el.className=='string'?'.'+el.className.split(' ')[0]:''))});
+var pres=[].slice.call(document.querySelectorAll('.content pre')),sp=pres.filter(function(p){return p.scrollWidth>p.clientWidth+1}).length;
+window.__qa={pageOverflow:d.scrollWidth-d.clientWidth,contOverflow:cont?cont.scrollWidth-cont.clientWidth:0,contRight:cont?Math.round(cont.getBoundingClientRect().right-w):0,over:over.length,overList:over.slice(0,4).join(' '),pre:pres.length,scrollingPre:sp,errs:errs.slice(),slop:d.classList.contains('slop'),dark:document.body.classList.contains('dark-theme'),tocVisible:!!(document.querySelector('.article-toc')&&getComputedStyle(document.querySelector('.article-toc')).display!='none'),tocActive:document.querySelectorAll('#TableOfContents li.active').length};
+window.__qaReady=true;},1200)});})();
+</script>
+
 <script>
 (function () {
     try {
@@ -31,11 +44,11 @@
 
 
 
-<script defer language="javascript" type="text/javascript" src="/js/bundle.min.852feb3a1dc43af80c082c39aa7d364c1c49abd7e2c9e69992bbe728e5086262.js"></script>
+<script defer language="javascript" type="text/javascript" src="/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/js/bundle.min.852feb3a1dc43af80c082c39aa7d364c1c49abd7e2c9e69992bbe728e5086262.js"></script>
 
 
 
-<script defer src="/js/slop.min.0711734db5a8fb16c7b2686eead28a89be7f3be29afc1a2f5768d3808b1d0c69.js"></script>
+<script defer src="/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/js/slop.min.0711734db5a8fb16c7b2686eead28a89be7f3be29afc1a2f5768d3808b1d0c69.js"></script>
 
 
 
@@ -85,17 +98,17 @@
 <meta name="twitter:description" content="" />
 
 
-<base href="/posts/cloud-security-5/" />
-<link rel="canonical" href="/posts/cloud-security-5/" itemprop="url" />
-<meta name="url" content="/posts/cloud-security-5/" />
-<meta name="twitter:url" content="/posts/cloud-security-5/" />
-<meta property="og:url" content="/posts/cloud-security-5/" />
+<base href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/cloud-security-5/" />
+<link rel="canonical" href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/cloud-security-5/" itemprop="url" />
+<meta name="url" content="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/cloud-security-5/" />
+<meta name="twitter:url" content="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/cloud-security-5/" />
+<meta property="og:url" content="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/cloud-security-5/" />
 
 
 <meta property="og:updated_time" content="2025-06-13T16:59:57&#43;05:30" />
 
 
-<link rel="sitemap" type="application/xml" title="Sitemap" href='/sitemap.xml' />
+<link rel="sitemap" type="application/xml" title="Sitemap" href='https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/sitemap.xml' />
 
 <meta name="robots" content="index,follow" />
 <meta name="googlebot" content="index,follow" />
@@ -124,7 +137,7 @@
     
     
 
-<link type="text/css" rel="stylesheet" href="/css/bundle.min.6f05c0f09107106a97f285317d97f08d41e2ed5f427379a7babddeb599f30cf3.css">
+<link type="text/css" rel="stylesheet" href="/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/css/bundle.min.6f05c0f09107106a97f285317d97f08d41e2ed5f427379a7babddeb599f30cf3.css">
 
 
     
@@ -196,12 +209,12 @@
         <div class="sidebar-about">
     <h1 class="brand">
         
-            <a href="/">
+            <a href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/">
                 <img src="/images/avatar.jpg" alt="brand image">
             </a>
         
         
-            <a href="/">
+            <a href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/">
                 <h1>ZePacifist&#39;s Blog</h1>
             </a>
         
@@ -298,15 +311,15 @@
                         </li>
                         
                             <li class="bullet">
-                                <a href="/posts/cloud-security-11/">Hands on Cloud Pentesting: 11 - Cloudgoat ec2_ssrf</a>
+                                <a href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/cloud-security-11/">Hands on Cloud Pentesting: 11 - Cloudgoat ec2_ssrf</a>
                             </li>
                         
                             <li class="bullet">
-                                <a href="/posts/uiuctf-2025/">UIUCTF 2025 - Shipping Bay, Upload, Upload, and Away</a>
+                                <a href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/uiuctf-2025/">UIUCTF 2025 - Shipping Bay, Upload, Upload, and Away</a>
                             </li>
                         
                             <li class="bullet">
-                                <a href="/posts/cloud-security-10/">Hands on Cloud Pentesting: 10 - Cloudgoat cloud_breach_s3</a>
+                                <a href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/cloud-security-10/">Hands on Cloud Pentesting: 10 - Cloudgoat cloud_breach_s3</a>
                             </li>
                         
                     
@@ -430,7 +443,7 @@ powered by <a target="_blank" href="https://gohugo.io">Hugo</a> | themed with <a
 <div class="post">
   <div class="info">
   <h1 class="post-title">
-    <a href="/posts/cloud-security-5/">Hands on Cloud Pentesting: 5 - Cloudgoat lambda_privesc</a>
+    <a href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/cloud-security-5/">Hands on Cloud Pentesting: 5 - Cloudgoat lambda_privesc</a>
   </h1>
 
   <div class="headline">
@@ -455,11 +468,11 @@ powered by <a target="_blank" href="https://gohugo.io">Hugo</a> | themed with <a
     <ul class="tags">
       
       <li class="tag-cloud">
-        <a href="/tags/cloud">cloud</a>
+        <a href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/tags/cloud">cloud</a>
       </li>
       
       <li class="tag-aws">
-        <a href="/tags/aws">aws</a>
+        <a href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/tags/aws">aws</a>
       </li>
       
     </ul>
@@ -469,7 +482,7 @@ powered by <a target="_blank" href="https://gohugo.io">Hugo</a> | themed with <a
   
   
   <p class="seriesname">
-    Series: <a href="/series/hands-on-cloud-pentesting">Hands on Cloud Pentesting</a>
+    Series: <a href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/series/hands-on-cloud-pentesting">Hands on Cloud Pentesting</a>
   </p>
   
 
@@ -488,10 +501,10 @@ powered by <a target="_blank" href="https://gohugo.io">Hugo</a> | themed with <a
 <p>Start the scenario using the following command</p>
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>cloudgoat create lambda_privesc
 </span></span></code></pre></div><p>We can setup the given access key and secret key for IAM user Chris as profile chris.
-<img src="/posts/cloud-security-5/image.png" alt="configure profile">
-<img src="/posts/cloud-security-5/image-1.png" alt="get caller identity">
+<img src="/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/cloud-security-5/image.png" alt="configure profile">
+<img src="/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/cloud-security-5/image-1.png" alt="get caller identity">
 Our username is <code>chris-cgidqyneyhh86l</code>. Using the username we can enumerate the iam policies.
-<img src="/posts/cloud-security-5/image-2.png" alt="enumerate policies">
+<img src="/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/cloud-security-5/image-2.png" alt="enumerate policies">
 We can see that there is one attached policy called <code>cg-chris-policy-cgidqyneyhh86l</code>. We can try to read the policy document. For that, first we need to get the default version of the policy and then get that version.</p>
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-json" data-lang="json"><span style="display:flex;"><span><span style="color:#75715e">//aws iam get-policy --profile chris --policy-arn &#34;arn:aws:iam::1234567890:policy/cg-chris-policy-cgidqyneyhh86l&#34;
 </span></span></span><span style="display:flex;"><span>{
@@ -594,9 +607,9 @@ We can see that there is one attached policy called <code>cg-chris-policy-cgidqy
 </span></span></code></pre></div><p>There are 2 roles available but only <code>cg-lambdaManager-role-cgidqyneyhh86l</code> has the policy which will allow the Principal - arn of chris user(our user) to allow to Assume the role. To assume the role we can use the following command.</p>
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>aws sts assume-role --role-arn arn:aws:iam::1234567890:role/cg-lambdaManager-role-cgidqyneyhh86l --role-session-name lambdamanager --profile chris
 </span></span></code></pre></div><p>This gives us AccessKeyId, SecretAccessKey and a temporary SessionToken. We can configure this as a new profile.
-<img src="/posts/cloud-security-5/image-3.png" alt="second profile">
+<img src="/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/cloud-security-5/image-3.png" alt="second profile">
 Now lets checkout the policies of the role we have gained access to.
-<img src="/posts/cloud-security-5/image-4.png" alt="check policy"></p>
+<img src="/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/cloud-security-5/image-4.png" alt="check policy"></p>
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-json" data-lang="json"><span style="display:flex;"><span><span style="color:#75715e">//aws iam get-policy-version --profile chris --policy-arn &#34;arn:aws:iam::1234567890:policy/cg-lambdaManager-policy-cgidqyneyhh86l&#34; --version-id v1
 </span></span></span><span style="display:flex;"><span><span style="color:#75715e">// v1 was the default policy version
 </span></span></span><span style="display:flex;"><span>{
@@ -622,7 +635,7 @@ Now lets checkout the policies of the role we have gained access to.
 </span></span><span style="display:flex;"><span>}
 </span></span></code></pre></div><p>Now we have 2 actions: <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_use_passrole.html" target="_blank">iam:PassRole</a> which allows us to pass a role to a service or resource like EC2 or lambda functions and <a href="https://docs.aws.amazon.com/lambda/latest/api/API_Operations.html" target="_blank">lambda:*</a> which gives the role access to run any lambda operations.</p>
 <p>If we look back to the <code>cg-debug-role-cgidqyneyhh86l</code> role which we had found earlier, we can notice that the Principal/who can assume this role is <code>lambda.amazonaws.com</code> meaning that lambda functions can assume this role. Lets see what the debug role policy is.
-<img src="/posts/cloud-security-5/image-5.png" alt="get role policy">
+<img src="/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/cloud-security-5/image-5.png" alt="get role policy">
 The attached policy, <a href="https://docs.aws.amazon.com/aws-managed-policy/latest/reference/AdministratorAccess.html" target="_blank">AdministratorAccess</a> is an AWS managed policy which provides full access to services and resources which is our scenario goal.</p>
 <p>All the permissions we have with the lambdaManager role satifies the conditions for the privilege escalation technique - <a href="https://hackingthe.cloud/aws/exploitation/iam_privilege_escalation/#iampassrole-lambdacreatefunction-lambdainvokefunction" target="_blank">https://hackingthe.cloud/aws/exploitation/iam_privilege_escalation/#iampassrole-lambdacreatefunction-lambdainvokefunction</a>. An exploit for the same is available <a href="https://cloud.hacktricks.wiki/en/pentesting-cloud/aws-security/aws-privilege-escalation/aws-lambda-privesc.html#iampassrole-lambdacreatefunction-lambdainvokefunction--lambdainvokefunctionurl" target="_blank">here</a>.</p>
 <ul>
@@ -699,7 +712,7 @@ Now if we list the lambda functions, we should see our new function here.</li>
 <li>Check the attached policies of user chris</li>
 </ol>
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>aws iam list-attached-user-policies --profile chris --user-name chris-cgidqyneyhh86l
-</span></span></code></pre></div><p><img src="/posts/cloud-security-5/image-6.png" alt="administrator access"></p>
+</span></span></code></pre></div><p><img src="/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/cloud-security-5/image-6.png" alt="administrator access"></p>
 <p>We can see that the AdministratorAccess policy has been added and we have achieved the scenario goal!</p>
 <p>Before stopping the scenario, don&rsquo;t forget to delete the lambda function we have created.</p>
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>aws lambda delete-function --function-name my_function --region us-east-1 --profile lambdamanager
@@ -719,7 +732,7 @@ Now if we list the lambda functions, we should see our new function here.</li>
     
     
     <p>
-    This is a post in the <b><a href="/series/hands-on-cloud-pentesting">Hands on Cloud Pentesting</a></b> series.
+    This is a post in the <b><a href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/series/hands-on-cloud-pentesting">Hands on Cloud Pentesting</a></b> series.
         <br>Other posts in this series:
         <ul class="series">
             
@@ -728,42 +741,42 @@ Now if we list the lambda functions, we should see our new function here.</li>
             <li>
                 August 27, 2025 -
                 
-                    <a href="/posts/cloud-security-11/">Hands on Cloud Pentesting: 11 - Cloudgoat ec2_ssrf</a>
+                    <a href="/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/cloud-security-11/">Hands on Cloud Pentesting: 11 - Cloudgoat ec2_ssrf</a>
                 
             </li>
             
             <li>
                 July 14, 2025 -
                 
-                    <a href="/posts/cloud-security-10/">Hands on Cloud Pentesting: 10 - Cloudgoat cloud_breach_s3</a>
+                    <a href="/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/cloud-security-10/">Hands on Cloud Pentesting: 10 - Cloudgoat cloud_breach_s3</a>
                 
             </li>
             
             <li>
                 July 2, 2025 -
                 
-                    <a href="/posts/cloud-security-9/">Hands on Cloud Pentesting: 9 - Cloudgoat vulnerable_lambda</a>
+                    <a href="/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/cloud-security-9/">Hands on Cloud Pentesting: 9 - Cloudgoat vulnerable_lambda</a>
                 
             </li>
             
             <li>
                 June 24, 2025 -
                 
-                    <a href="/posts/cloud-security-8/">Hands on Cloud Pentesting: 8 - Cloudgoat rce_web_app</a>
+                    <a href="/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/cloud-security-8/">Hands on Cloud Pentesting: 8 - Cloudgoat rce_web_app</a>
                 
             </li>
             
             <li>
                 June 20, 2025 -
                 
-                    <a href="/posts/cloud-security-7/">Hands on Cloud Pentesting: 7 - Cloudgoat vulnerable_cognito</a>
+                    <a href="/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/cloud-security-7/">Hands on Cloud Pentesting: 7 - Cloudgoat vulnerable_cognito</a>
                 
             </li>
             
             <li>
                 June 18, 2025 -
                 
-                    <a href="/posts/cloud-security-6/">Hands on Cloud Pentesting: 6 - Cloudgoat sqs_flag_shop</a>
+                    <a href="/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/cloud-security-6/">Hands on Cloud Pentesting: 6 - Cloudgoat sqs_flag_shop</a>
                 
             </li>
             
@@ -777,35 +790,35 @@ Now if we list the lambda functions, we should see our new function here.</li>
             <li>
                 June 12, 2025 -
                 
-                    <a href="/posts/cloud-security-4/">Hands on Cloud Pentesting: 4 - Cloudgoat iam_privesc_by_rollback</a>
+                    <a href="/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/cloud-security-4/">Hands on Cloud Pentesting: 4 - Cloudgoat iam_privesc_by_rollback</a>
                 
             </li>
             
             <li>
                 June 9, 2025 -
                 
-                    <a href="/posts/cloud-security-3/">Hands on Cloud Pentesting: 3 - flaws.cloud</a>
+                    <a href="/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/cloud-security-3/">Hands on Cloud Pentesting: 3 - flaws.cloud</a>
                 
             </li>
             
             <li>
                 June 7, 2025 -
                 
-                    <a href="/posts/cloud-security-2/">Hands on Cloud Pentesting: 2 - Cloudgoat iam_privesc_by_key_rotation</a>
+                    <a href="/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/cloud-security-2/">Hands on Cloud Pentesting: 2 - Cloudgoat iam_privesc_by_key_rotation</a>
                 
             </li>
             
             <li>
                 May 20, 2025 -
                 
-                    <a href="/posts/cloud-security-1/">Hands on Cloud Pentesting: 1 - Cloudgoat sns_secrets</a>
+                    <a href="/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/cloud-security-1/">Hands on Cloud Pentesting: 1 - Cloudgoat sns_secrets</a>
                 
             </li>
             
             <li>
                 May 16, 2025 -
                 
-                    <a href="/posts/cloud-security-0/">Hands on Cloud Pentesting: 0 to Hero with 0$</a>
+                    <a href="/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/cloud-security-0/">Hands on Cloud Pentesting: 0 to Hero with 0$</a>
                 
             </li>
             

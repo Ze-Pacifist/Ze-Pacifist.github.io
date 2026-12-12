@@ -1,7 +1,20 @@
 <!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en-us" lang="en-us">
 <head>
-    
+    <script>
+ 
+(function(){var errs=[];window.addEventListener('error',function(e){if(e.message)errs.push(e.message)});
+window.addEventListener('unhandledrejection',function(e){errs.push('rejection: '+(e.reason&&e.reason.message||e.reason))});
+window.__qaReady=false;
+window.addEventListener('load',function(){setTimeout(function(){
+var d=document.documentElement,w=d.clientWidth,over=[];
+var cont=document.querySelector('.container.content');
+document.querySelectorAll('.content *').forEach(function(el){if(el.closest('pre')||el.closest('.slop-only')||el.closest('[aria-hidden=true]'))return;var r=el.getBoundingClientRect();if(r.width&&r.right>w+1)over.push(el.tagName+(el.className&&typeof el.className=='string'?'.'+el.className.split(' ')[0]:''))});
+var pres=[].slice.call(document.querySelectorAll('.content pre')),sp=pres.filter(function(p){return p.scrollWidth>p.clientWidth+1}).length;
+window.__qa={pageOverflow:d.scrollWidth-d.clientWidth,contOverflow:cont?cont.scrollWidth-cont.clientWidth:0,contRight:cont?Math.round(cont.getBoundingClientRect().right-w):0,over:over.length,overList:over.slice(0,4).join(' '),pre:pres.length,scrollingPre:sp,errs:errs.slice(),slop:d.classList.contains('slop'),dark:document.body.classList.contains('dark-theme'),tocVisible:!!(document.querySelector('.article-toc')&&getComputedStyle(document.querySelector('.article-toc')).display!='none'),tocActive:document.querySelectorAll('#TableOfContents li.active').length};
+window.__qaReady=true;},1200)});})();
+</script>
+
 <script>
 (function () {
     try {
@@ -31,11 +44,11 @@
 
 
 
-<script defer language="javascript" type="text/javascript" src="/js/bundle.min.852feb3a1dc43af80c082c39aa7d364c1c49abd7e2c9e69992bbe728e5086262.js"></script>
+<script defer language="javascript" type="text/javascript" src="/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/js/bundle.min.852feb3a1dc43af80c082c39aa7d364c1c49abd7e2c9e69992bbe728e5086262.js"></script>
 
 
 
-<script defer src="/js/slop.min.0711734db5a8fb16c7b2686eead28a89be7f3be29afc1a2f5768d3808b1d0c69.js"></script>
+<script defer src="/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/js/slop.min.0711734db5a8fb16c7b2686eead28a89be7f3be29afc1a2f5768d3808b1d0c69.js"></script>
 
 
 
@@ -81,18 +94,18 @@
 <meta name="twitter:description" content="" />
 
 
-<base href="/tags/web/" />
-<link rel="canonical" href="/tags/web/" itemprop="url" />
-<meta name="url" content="/tags/web/" />
-<meta name="twitter:url" content="/tags/web/" />
-<meta property="og:url" content="/tags/web/" />
+<base href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/tags/web/" />
+<link rel="canonical" href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/tags/web/" itemprop="url" />
+<meta name="url" content="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/tags/web/" />
+<meta name="twitter:url" content="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/tags/web/" />
+<meta property="og:url" content="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/tags/web/" />
 
 
 <meta property="og:updated_time" content="2025-07-28T20:31:18&#43;05:30" />
 
 
-<link rel="sitemap" type="application/xml" title="Sitemap" href='/sitemap.xml' />
-<link href="/tags/web/index.xml" rel="alternate" type="application/rss+xml" title="" />
+<link rel="sitemap" type="application/xml" title="Sitemap" href='https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/sitemap.xml' />
+<link href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/tags/web/index.xml" rel="alternate" type="application/rss+xml" title="" />
 
 <meta name="robots" content="index,follow" />
 <meta name="googlebot" content="index,follow" />
@@ -121,7 +134,7 @@
     
     
 
-<link type="text/css" rel="stylesheet" href="/css/bundle.min.6f05c0f09107106a97f285317d97f08d41e2ed5f427379a7babddeb599f30cf3.css">
+<link type="text/css" rel="stylesheet" href="/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/css/bundle.min.6f05c0f09107106a97f285317d97f08d41e2ed5f427379a7babddeb599f30cf3.css">
 
 
     
@@ -193,12 +206,12 @@
         <div class="sidebar-about">
     <h1 class="brand">
         
-            <a href="/">
+            <a href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/">
                 <img src="/images/avatar.jpg" alt="brand image">
             </a>
         
         
-            <a href="/">
+            <a href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/">
                 <h1>ZePacifist&#39;s Blog</h1>
             </a>
         
@@ -295,15 +308,15 @@
                         </li>
                         
                             <li class="bullet">
-                                <a href="/posts/cloud-security-11/">Hands on Cloud Pentesting: 11 - Cloudgoat ec2_ssrf</a>
+                                <a href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/cloud-security-11/">Hands on Cloud Pentesting: 11 - Cloudgoat ec2_ssrf</a>
                             </li>
                         
                             <li class="bullet">
-                                <a href="/posts/uiuctf-2025/">UIUCTF 2025 - Shipping Bay, Upload, Upload, and Away</a>
+                                <a href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/uiuctf-2025/">UIUCTF 2025 - Shipping Bay, Upload, Upload, and Away</a>
                             </li>
                         
                             <li class="bullet">
-                                <a href="/posts/cloud-security-10/">Hands on Cloud Pentesting: 10 - Cloudgoat cloud_breach_s3</a>
+                                <a href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/cloud-security-10/">Hands on Cloud Pentesting: 10 - Cloudgoat cloud_breach_s3</a>
                             </li>
                         
                     
@@ -427,7 +440,7 @@ powered by <a target="_blank" href="https://gohugo.io">Hugo</a> | themed with <a
         
             <li>
                 <span class="title">
-                    <a href="/posts/uiuctf-2025/">UIUCTF 2025 - Shipping Bay, Upload, Upload, and Away</a>
+                    <a href="/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/uiuctf-2025/">UIUCTF 2025 - Shipping Bay, Upload, Upload, and Away</a>
                 </span>
                 <span class="published">
                     <time class="pull-right post-list">July 28, 2025</time>
@@ -436,7 +449,7 @@ powered by <a target="_blank" href="https://gohugo.io">Hugo</a> | themed with <a
         
             <li>
                 <span class="title">
-                    <a href="/posts/r3ctf-2025/">R3CTF 2025 - Evalgelist, Silent Profit</a>
+                    <a href="/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/r3ctf-2025/">R3CTF 2025 - Evalgelist, Silent Profit</a>
                 </span>
                 <span class="published">
                     <time class="pull-right post-list">July 5, 2025</time>
@@ -445,7 +458,7 @@ powered by <a target="_blank" href="https://gohugo.io">Hugo</a> | themed with <a
         
             <li>
                 <span class="title">
-                    <a href="/posts/smileyctf-2025/">SmileyCTF 2025 - Sculpture Revenge, dry-ice-n-co</a>
+                    <a href="/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/smileyctf-2025/">SmileyCTF 2025 - Sculpture Revenge, dry-ice-n-co</a>
                 </span>
                 <span class="published">
                     <time class="pull-right post-list">June 14, 2025</time>
@@ -454,7 +467,7 @@ powered by <a target="_blank" href="https://gohugo.io">Hugo</a> | themed with <a
         
             <li>
                 <span class="title">
-                    <a href="/posts/themission-nahamcon2025ctf/">The Mission - NahamCon 2025 CTF</a>
+                    <a href="/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/themission-nahamcon2025ctf/">The Mission - NahamCon 2025 CTF</a>
                 </span>
                 <span class="published">
                     <time class="pull-right post-list">May 25, 2025</time>
@@ -463,7 +476,7 @@ powered by <a target="_blank" href="https://gohugo.io">Hugo</a> | themed with <a
         
             <li>
                 <span class="title">
-                    <a href="/posts/round11-alpacahack2025/">AlpacaHack CTF Round 11(Web)</a>
+                    <a href="/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/round11-alpacahack2025/">AlpacaHack CTF Round 11(Web)</a>
                 </span>
                 <span class="published">
                     <time class="pull-right post-list">May 18, 2025</time>
@@ -472,7 +485,7 @@ powered by <a target="_blank" href="https://gohugo.io">Hugo</a> | themed with <a
         
             <li>
                 <span class="title">
-                    <a href="/posts/midnight-sun2025/">Midnight Sun CTF 2025 Quals - Hackchan, Shot Host</a>
+                    <a href="/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/midnight-sun2025/">Midnight Sun CTF 2025 Quals - Hackchan, Shot Host</a>
                 </span>
                 <span class="published">
                     <time class="pull-right post-list">May 18, 2025</time>
@@ -484,7 +497,7 @@ powered by <a target="_blank" href="https://gohugo.io">Hugo</a> | themed with <a
         
             <li>
                 <span class="title">
-                    <a href="/posts/requirednotes-bi0sctf2024/">Required Notes - bi0sCTF 2024</a>
+                    <a href="/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/requirednotes-bi0sctf2024/">Required Notes - bi0sCTF 2024</a>
                 </span>
                 <span class="published">
                     <time class="pull-right post-list">February 28, 2024</time>
@@ -496,7 +509,7 @@ powered by <a target="_blank" href="https://gohugo.io">Hugo</a> | themed with <a
         
             <li>
                 <span class="title">
-                    <a href="/posts/awesomenotes2-hackluctf2023/">Awesomenotes II - Hack.lu CTF 2023</a>
+                    <a href="/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/awesomenotes2-hackluctf2023/">Awesomenotes II - Hack.lu CTF 2023</a>
                 </span>
                 <span class="published">
                     <time class="pull-right post-list">October 16, 2023</time>
@@ -508,7 +521,7 @@ powered by <a target="_blank" href="https://gohugo.io">Hugo</a> | themed with <a
         
             <li>
                 <span class="title">
-                    <a href="/posts/memodrive-linectf2022/">Memo Drive - Linectf 2022</a>
+                    <a href="/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/memodrive-linectf2022/">Memo Drive - Linectf 2022</a>
                 </span>
                 <span class="published">
                     <time class="pull-right post-list">March 29, 2022</time>
@@ -517,7 +530,7 @@ powered by <a target="_blank" href="https://gohugo.io">Hugo</a> | themed with <a
         
             <li>
                 <span class="title">
-                    <a href="/posts/gitfileexplorer-zer0pts2022/">Gitfile Explorer - Zer0pts 2022</a>
+                    <a href="/Ze-Pacifist/ze-pacifist.github.io/qa-preview-10/docs/posts/gitfileexplorer-zer0pts2022/">Gitfile Explorer - Zer0pts 2022</a>
                 </span>
                 <span class="published">
                     <time class="pull-right post-list">March 22, 2022</time>
