@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Tags on </title>
-		<link>/tags/</link>
+		<link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-hugo-preview/docs/tags/</link>
 		<description>Recent content in Tags on </description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
@@ -12,138 +12,138 @@
 		
 			<lastBuildDate>Wed, 27 Aug 2025 12:34:25 +0530</lastBuildDate>
 		
-			<atom:link href="/tags/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-hugo-preview/docs/tags/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Aws</title>
-				<link>/tags/aws/</link>
+				<link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-hugo-preview/docs/tags/aws/</link>
 				<pubDate>Wed, 27 Aug 2025 12:34:25 +0530</pubDate>
-				<guid>/tags/aws/</guid>
+				<guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-hugo-preview/docs/tags/aws/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Cloud</title>
-				<link>/tags/cloud/</link>
+				<link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-hugo-preview/docs/tags/cloud/</link>
 				<pubDate>Wed, 27 Aug 2025 12:34:25 +0530</pubDate>
-				<guid>/tags/cloud/</guid>
+				<guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-hugo-preview/docs/tags/cloud/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Idontknowwhatimdoingplssendhelp</title>
-				<link>/tags/idontknowwhatimdoingplssendhelp/</link>
+				<link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-hugo-preview/docs/tags/idontknowwhatimdoingplssendhelp/</link>
 				<pubDate>Mon, 28 Jul 2025 20:31:18 +0530</pubDate>
-				<guid>/tags/idontknowwhatimdoingplssendhelp/</guid>
+				<guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-hugo-preview/docs/tags/idontknowwhatimdoingplssendhelp/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Web</title>
-				<link>/tags/web/</link>
+				<link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-hugo-preview/docs/tags/web/</link>
 				<pubDate>Mon, 28 Jul 2025 20:31:18 +0530</pubDate>
-				<guid>/tags/web/</guid>
+				<guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-hugo-preview/docs/tags/web/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Php</title>
-				<link>/tags/php/</link>
+				<link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-hugo-preview/docs/tags/php/</link>
 				<pubDate>Sat, 05 Jul 2025 13:06:03 +0530</pubDate>
-				<guid>/tags/php/</guid>
+				<guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-hugo-preview/docs/tags/php/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Xss</title>
-				<link>/tags/xss/</link>
+				<link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-hugo-preview/docs/tags/xss/</link>
 				<pubDate>Sat, 05 Jul 2025 13:06:03 +0530</pubDate>
-				<guid>/tags/xss/</guid>
+				<guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-hugo-preview/docs/tags/xss/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Java</title>
-				<link>/tags/java/</link>
+				<link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-hugo-preview/docs/tags/java/</link>
 				<pubDate>Sat, 14 Jun 2025 12:52:05 +0530</pubDate>
-				<guid>/tags/java/</guid>
+				<guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-hugo-preview/docs/tags/java/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Api</title>
-				<link>/tags/api/</link>
+				<link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-hugo-preview/docs/tags/api/</link>
 				<pubDate>Sun, 25 May 2025 13:00:08 +0530</pubDate>
-				<guid>/tags/api/</guid>
+				<guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-hugo-preview/docs/tags/api/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Graphql</title>
-				<link>/tags/graphql/</link>
+				<link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-hugo-preview/docs/tags/graphql/</link>
 				<pubDate>Sun, 25 May 2025 13:00:08 +0530</pubDate>
-				<guid>/tags/graphql/</guid>
+				<guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-hugo-preview/docs/tags/graphql/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Csrf</title>
-				<link>/tags/csrf/</link>
+				<link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-hugo-preview/docs/tags/csrf/</link>
 				<pubDate>Sun, 18 May 2025 19:05:22 +0530</pubDate>
-				<guid>/tags/csrf/</guid>
+				<guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-hugo-preview/docs/tags/csrf/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Pentesting</title>
-				<link>/tags/pentesting/</link>
+				<link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-hugo-preview/docs/tags/pentesting/</link>
 				<pubDate>Fri, 16 May 2025 15:31:23 +0530</pubDate>
-				<guid>/tags/pentesting/</guid>
+				<guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-hugo-preview/docs/tags/pentesting/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Nodejs</title>
-				<link>/tags/nodejs/</link>
+				<link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-hugo-preview/docs/tags/nodejs/</link>
 				<pubDate>Wed, 28 Feb 2024 14:01:06 +0000</pubDate>
-				<guid>/tags/nodejs/</guid>
+				<guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-hugo-preview/docs/tags/nodejs/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Prototype Pollution</title>
-				<link>/tags/prototype-pollution/</link>
+				<link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-hugo-preview/docs/tags/prototype-pollution/</link>
 				<pubDate>Wed, 28 Feb 2024 14:01:06 +0000</pubDate>
-				<guid>/tags/prototype-pollution/</guid>
+				<guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-hugo-preview/docs/tags/prototype-pollution/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Require</title>
-				<link>/tags/require/</link>
+				<link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-hugo-preview/docs/tags/require/</link>
 				<pubDate>Wed, 28 Feb 2024 14:01:06 +0000</pubDate>
-				<guid>/tags/require/</guid>
+				<guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-hugo-preview/docs/tags/require/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>MXSS</title>
-				<link>/tags/mxss/</link>
+				<link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-hugo-preview/docs/tags/mxss/</link>
 				<pubDate>Mon, 16 Oct 2023 17:09:06 +0000</pubDate>
-				<guid>/tags/mxss/</guid>
+				<guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-hugo-preview/docs/tags/mxss/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>RE</title>
-				<link>/tags/re/</link>
+				<link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-hugo-preview/docs/tags/re/</link>
 				<pubDate>Fri, 24 Mar 2023 14:51:15 +0000</pubDate>
-				<guid>/tags/re/</guid>
+				<guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-hugo-preview/docs/tags/re/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Lfi</title>
-				<link>/tags/lfi/</link>
+				<link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-hugo-preview/docs/tags/lfi/</link>
 				<pubDate>Tue, 29 Mar 2022 16:55:28 -0400</pubDate>
-				<guid>/tags/lfi/</guid>
+				<guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-hugo-preview/docs/tags/lfi/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Notes</title>
-				<link>/tags/notes/</link>
+				<link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-hugo-preview/docs/tags/notes/</link>
 				<pubDate>Tue, 29 Mar 2022 16:55:28 -0400</pubDate>
-				<guid>/tags/notes/</guid>
+				<guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-hugo-preview/docs/tags/notes/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Ocr</title>
-				<link>/tags/ocr/</link>
+				<link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-hugo-preview/docs/tags/ocr/</link>
 				<pubDate>Tue, 15 Mar 2022 02:15:16 +0000</pubDate>
-				<guid>/tags/ocr/</guid>
+				<guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-hugo-preview/docs/tags/ocr/</guid>
 				<description></description>
 			</item>
 	</channel>
