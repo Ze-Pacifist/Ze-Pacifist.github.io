@@ -2,192 +2,192 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Posts on </title>
-    <link>/posts/</link>
+    <link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/</link>
     <description>Recent content in Posts on </description>
     <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate>Wed, 27 Aug 2025 12:34:25 +0530</lastBuildDate>
-    <atom:link href="/posts/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Hands on Cloud Pentesting: 11 - Cloudgoat ec2_ssrf</title>
-      <link>/posts/cloud-security-11/</link>
+      <link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/cloud-security-11/</link>
       <pubDate>Wed, 27 Aug 2025 12:34:25 +0530</pubDate>
-      <guid>/posts/cloud-security-11/</guid>
+      <guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/cloud-security-11/</guid>
       <description></description>
     </item>
     <item>
       <title>UIUCTF 2025 - Shipping Bay, Upload, Upload, and Away</title>
-      <link>/posts/uiuctf-2025/</link>
+      <link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/uiuctf-2025/</link>
       <pubDate>Mon, 28 Jul 2025 20:31:18 +0530</pubDate>
-      <guid>/posts/uiuctf-2025/</guid>
+      <guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/uiuctf-2025/</guid>
       <description>&lt;p&gt;&lt;strong&gt;tl;dr&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Writeup for &amp;ldquo;Shipping Bay&amp;rdquo; and &amp;ldquo;Upload, Upload, and Away&amp;rdquo; from UIUCTF 2025&lt;/li&gt;&#xA;&lt;li&gt;Shipping Bay - utilize Unmarshal unicode parsing behaviour to bypass &lt;code&gt;supply_type&lt;/code&gt; check&lt;/li&gt;&#xA;&lt;li&gt;Upload, Upload, and Away - Leak flag using compile time error caused with Template Literal Type&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
     </item>
     <item>
       <title>Hands on Cloud Pentesting: 10 - Cloudgoat cloud_breach_s3</title>
-      <link>/posts/cloud-security-10/</link>
+      <link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/cloud-security-10/</link>
       <pubDate>Mon, 14 Jul 2025 20:29:12 +0530</pubDate>
-      <guid>/posts/cloud-security-10/</guid>
+      <guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/cloud-security-10/</guid>
       <description></description>
     </item>
     <item>
       <title>R3CTF 2025 - Evalgelist, Silent Profit</title>
-      <link>/posts/r3ctf-2025/</link>
+      <link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/r3ctf-2025/</link>
       <pubDate>Sat, 05 Jul 2025 13:06:03 +0530</pubDate>
-      <guid>/posts/r3ctf-2025/</guid>
+      <guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/r3ctf-2025/</guid>
       <description>&lt;p&gt;&lt;strong&gt;tl;dr&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Writeup for &amp;ldquo;Evalgelist&amp;rdquo; and &amp;ldquo;Silent Profit&amp;rdquo; from R3CTF 2025&lt;/li&gt;&#xA;&lt;li&gt;Evalgelist - PHP eval filter bypass using &lt;code&gt;include&lt;/code&gt; and heredoc string.&lt;/li&gt;&#xA;&lt;li&gt;Silent Profit - XSS through PHP unserialize error - Creation of dynamic property Exception.&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
     </item>
     <item>
       <title>Hands on Cloud Pentesting: 9 - Cloudgoat vulnerable_lambda</title>
-      <link>/posts/cloud-security-9/</link>
+      <link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/cloud-security-9/</link>
       <pubDate>Wed, 02 Jul 2025 18:56:23 +0530</pubDate>
-      <guid>/posts/cloud-security-9/</guid>
+      <guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/cloud-security-9/</guid>
       <description></description>
     </item>
     <item>
       <title>Hands on Cloud Pentesting: 8 - Cloudgoat rce_web_app</title>
-      <link>/posts/cloud-security-8/</link>
+      <link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/cloud-security-8/</link>
       <pubDate>Tue, 24 Jun 2025 16:01:44 +0530</pubDate>
-      <guid>/posts/cloud-security-8/</guid>
+      <guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/cloud-security-8/</guid>
       <description></description>
     </item>
     <item>
       <title>Hands on Cloud Pentesting: 7 - Cloudgoat vulnerable_cognito</title>
-      <link>/posts/cloud-security-7/</link>
+      <link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/cloud-security-7/</link>
       <pubDate>Fri, 20 Jun 2025 12:00:52 +0530</pubDate>
-      <guid>/posts/cloud-security-7/</guid>
+      <guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/cloud-security-7/</guid>
       <description></description>
     </item>
     <item>
       <title>Hands on Cloud Pentesting: 6 - Cloudgoat sqs_flag_shop</title>
-      <link>/posts/cloud-security-6/</link>
+      <link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/cloud-security-6/</link>
       <pubDate>Wed, 18 Jun 2025 12:17:36 +0530</pubDate>
-      <guid>/posts/cloud-security-6/</guid>
+      <guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/cloud-security-6/</guid>
       <description></description>
     </item>
     <item>
       <title>SmileyCTF 2025 - Sculpture Revenge, dry-ice-n-co</title>
-      <link>/posts/smileyctf-2025/</link>
+      <link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/smileyctf-2025/</link>
       <pubDate>Sat, 14 Jun 2025 12:52:05 +0530</pubDate>
-      <guid>/posts/smileyctf-2025/</guid>
+      <guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/smileyctf-2025/</guid>
       <description>&lt;p&gt;&lt;strong&gt;tl;dr&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Writeup for &amp;ldquo;Sculpture Revenge&amp;rdquo; and &amp;ldquo;dry-ice-n-co&amp;rdquo; from SmileyCTF 2025.&lt;/li&gt;&#xA;&lt;li&gt;Sculpture Revenge - Use &lt;code&gt;jseval&lt;/code&gt; in skulpt to execute javascript code and get XSS.&lt;/li&gt;&#xA;&lt;li&gt;dry-ice-n-co - Exploit logic bugs to increase balance amount and buy flag product.&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
     </item>
     <item>
       <title>Hands on Cloud Pentesting: 5 - Cloudgoat lambda_privesc</title>
-      <link>/posts/cloud-security-5/</link>
+      <link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/cloud-security-5/</link>
       <pubDate>Fri, 13 Jun 2025 16:59:57 +0530</pubDate>
-      <guid>/posts/cloud-security-5/</guid>
+      <guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/cloud-security-5/</guid>
       <description></description>
     </item>
     <item>
       <title>Hands on Cloud Pentesting: 4 - Cloudgoat iam_privesc_by_rollback</title>
-      <link>/posts/cloud-security-4/</link>
+      <link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/cloud-security-4/</link>
       <pubDate>Thu, 12 Jun 2025 16:09:27 +0530</pubDate>
-      <guid>/posts/cloud-security-4/</guid>
+      <guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/cloud-security-4/</guid>
       <description></description>
     </item>
     <item>
       <title>Hands on Cloud Pentesting: 3 - flaws.cloud</title>
-      <link>/posts/cloud-security-3/</link>
+      <link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/cloud-security-3/</link>
       <pubDate>Mon, 09 Jun 2025 15:47:20 +0530</pubDate>
-      <guid>/posts/cloud-security-3/</guid>
+      <guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/cloud-security-3/</guid>
       <description></description>
     </item>
     <item>
       <title>Hands on Cloud Pentesting: 2 - Cloudgoat iam_privesc_by_key_rotation</title>
-      <link>/posts/cloud-security-2/</link>
+      <link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/cloud-security-2/</link>
       <pubDate>Sat, 07 Jun 2025 18:50:02 +0530</pubDate>
-      <guid>/posts/cloud-security-2/</guid>
+      <guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/cloud-security-2/</guid>
       <description></description>
     </item>
     <item>
       <title>The Mission - NahamCon 2025 CTF</title>
-      <link>/posts/themission-nahamcon2025ctf/</link>
+      <link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/themission-nahamcon2025ctf/</link>
       <pubDate>Sun, 25 May 2025 13:00:08 +0530</pubDate>
-      <guid>/posts/themission-nahamcon2025ctf/</guid>
+      <guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/themission-nahamcon2025ctf/</guid>
       <description>&lt;p&gt;&lt;strong&gt;tl;dr&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Writeup for all challenges from &amp;ldquo;The Mission&amp;rdquo; - NahamCon 2025 CTF&lt;/li&gt;&#xA;&lt;li&gt;Flag1 - Found in &lt;code&gt;robots.txt&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;Flag2 - Java SpringBoot API actuator + WAF bypass using URL encoding&lt;/li&gt;&#xA;&lt;li&gt;Flag3 - Use actuator heapdump to reconstruct Authorization header to get token for &lt;code&gt;/internal-dash&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;Flag4 - Graphql introspection to reveal Queries -&amp;gt; use &lt;code&gt;users&lt;/code&gt; query list all users id, email and usernames&lt;/li&gt;&#xA;&lt;li&gt;Flag5 - Path traversal in internal-dash api&amp;rsquo;s to reveal internal api&amp;rsquo;s and change status of reports&lt;/li&gt;&#xA;&lt;li&gt;Flag6 - Convince the chatbot to reveal the flag.&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
     </item>
     <item>
       <title>Hands on Cloud Pentesting: 1 - Cloudgoat sns_secrets</title>
-      <link>/posts/cloud-security-1/</link>
+      <link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/cloud-security-1/</link>
       <pubDate>Tue, 20 May 2025 18:57:25 +0530</pubDate>
-      <guid>/posts/cloud-security-1/</guid>
+      <guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/cloud-security-1/</guid>
       <description></description>
     </item>
     <item>
       <title>AlpacaHack CTF Round 11(Web)</title>
-      <link>/posts/round11-alpacahack2025/</link>
+      <link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/round11-alpacahack2025/</link>
       <pubDate>Sun, 18 May 2025 19:05:35 +0530</pubDate>
-      <guid>/posts/round11-alpacahack2025/</guid>
+      <guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/round11-alpacahack2025/</guid>
       <description>&lt;p&gt;&lt;strong&gt;tl;dr&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Writeup for Jackpot and Redirector from AlpacaHack Round 11(Web)&lt;/li&gt;&#xA;&lt;li&gt;Jackpot - Use Unicode characters to send multiple 7&amp;rsquo;s as candidates to get flag&lt;/li&gt;&#xA;&lt;li&gt;Redirector - Open redirect -&amp;gt; filter bypass -&amp;gt; xss&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
     </item>
     <item>
       <title>Midnight Sun CTF 2025 Quals - Hackchan, Shot Host</title>
-      <link>/posts/midnight-sun2025/</link>
+      <link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/midnight-sun2025/</link>
       <pubDate>Sun, 18 May 2025 19:05:22 +0530</pubDate>
-      <guid>/posts/midnight-sun2025/</guid>
+      <guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/midnight-sun2025/</guid>
       <description>&lt;p&gt;&lt;strong&gt;tl;dr&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Writeup for &amp;ldquo;Hackchan&amp;rdquo; and &amp;ldquo;Shot Host&amp;rdquo; from MidnightSun CTF Quals.&lt;/li&gt;&#xA;&lt;li&gt;Hackchan - html injection -&amp;gt; meta redirect -&amp;gt; CSRF -&amp;gt; Race Condition&lt;/li&gt;&#xA;&lt;li&gt;Shot Host - Use lambda function to sign &lt;code&gt;x-amz-copy-source&lt;/code&gt; header into S3 pre-signed URL to copy png containing flag.&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
     </item>
     <item>
       <title>Hands on Cloud Pentesting: 0 to Hero with 0$</title>
-      <link>/posts/cloud-security-0/</link>
+      <link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/cloud-security-0/</link>
       <pubDate>Fri, 16 May 2025 15:31:23 +0530</pubDate>
-      <guid>/posts/cloud-security-0/</guid>
+      <guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/cloud-security-0/</guid>
       <description></description>
     </item>
     <item>
       <title>Required Notes - bi0sCTF 2024</title>
-      <link>/posts/requirednotes-bi0sctf2024/</link>
+      <link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/requirednotes-bi0sctf2024/</link>
       <pubDate>Wed, 28 Feb 2024 14:01:06 +0000</pubDate>
-      <guid>/posts/requirednotes-bi0sctf2024/</guid>
+      <guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/requirednotes-bi0sctf2024/</guid>
       <description>&lt;p&gt;&lt;strong&gt;tl;dr&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://www.code-intelligence.com/blog/cve-protobufjs-prototype-pollution-cve-2023-36665&#34; target=&#34;_blank&#34;&gt;prototype pollution&lt;/a&gt; in protobufjs&lt;/li&gt;&#xA;&lt;li&gt;Require gadget to &amp;ldquo;map&amp;rdquo; Healthcheck note to attacker note&lt;/li&gt;&#xA;&lt;li&gt;Bypass _pathCache checks by using relativeResolveCache[relResolveCacheIdentifier] which is not deleted upon clearing cache&lt;/li&gt;&#xA;&lt;li&gt;User object tag to leak admin note id character by character with ssleaks.&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
     </item>
     <item>
       <title>Awesomenotes II - Hack.lu CTF 2023</title>
-      <link>/posts/awesomenotes2-hackluctf2023/</link>
+      <link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/awesomenotes2-hackluctf2023/</link>
       <pubDate>Mon, 16 Oct 2023 17:09:06 +0000</pubDate>
-      <guid>/posts/awesomenotes2-hackluctf2023/</guid>
+      <guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/awesomenotes2-hackluctf2023/</guid>
       <description>&lt;p&gt;&lt;strong&gt;tl;dr&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;XSS + HTML sanitization library &lt;a href=&#34;https://github.com/rust-ammonia/ammonia/tree/master&#34; target=&#34;_blank&#34;&gt;(ammonia)&lt;/a&gt; bypass&lt;/li&gt;&#xA;&lt;li&gt;Namespace confusion in ammonia using custom allowed extra tags(math &amp;amp; style)&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
     </item>
     <item>
       <title>Required - HxpCTF 2022</title>
-      <link>/posts/required-hxpctf2022/</link>
+      <link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/required-hxpctf2022/</link>
       <pubDate>Fri, 24 Mar 2023 14:51:15 +0000</pubDate>
-      <guid>/posts/required-hxpctf2022/</guid>
+      <guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/required-hxpctf2022/</guid>
       <description>&lt;p&gt;&lt;strong&gt;tl;dr&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;nodejs require() shenanigans&lt;/li&gt;&#xA;&lt;li&gt;prototype pollution hell&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
     </item>
     <item>
       <title>Memo Drive - Linectf 2022</title>
-      <link>/posts/memodrive-linectf2022/</link>
+      <link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/memodrive-linectf2022/</link>
       <pubDate>Tue, 29 Mar 2022 16:55:28 -0400</pubDate>
-      <guid>/posts/memodrive-linectf2022/</guid>
+      <guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/memodrive-linectf2022/</guid>
       <description>&lt;p&gt;&lt;strong&gt;tl;dr&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;url parse bug&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
     </item>
     <item>
       <title>Gitfile Explorer - Zer0pts 2022</title>
-      <link>/posts/gitfileexplorer-zer0pts2022/</link>
+      <link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/gitfileexplorer-zer0pts2022/</link>
       <pubDate>Tue, 22 Mar 2022 13:40:25 +0000</pubDate>
-      <guid>/posts/gitfileexplorer-zer0pts2022/</guid>
+      <guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/gitfileexplorer-zer0pts2022/</guid>
       <description>&lt;p&gt;&lt;strong&gt;tl;dr&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Bypass preg_match, read flag&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
     </item>
     <item>
       <title>Rerecaptcha - Utctf 2022</title>
-      <link>/posts/rerecaptcha-utctf2022/</link>
+      <link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/rerecaptcha-utctf2022/</link>
       <pubDate>Tue, 15 Mar 2022 02:15:16 +0000</pubDate>
-      <guid>/posts/rerecaptcha-utctf2022/</guid>
+      <guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/rerecaptcha-utctf2022/</guid>
       <description>&lt;p&gt;&lt;strong&gt;tl;dr&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;solve 1000 captchas to get flag.&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
     </item>
     <item>
       <title>PwnQL - Hero CTF 2021</title>
-      <link>/posts/pwnql-heroctf2021/</link>
+      <link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/pwnql-heroctf2021/</link>
       <pubDate>Mon, 26 Apr 2021 11:14:36 -0400</pubDate>
-      <guid>/posts/pwnql-heroctf2021/</guid>
+      <guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/pwnql-heroctf2021/</guid>
       <description>&lt;p&gt;&lt;strong&gt;tl;dr&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Wildcard SQL injection&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
     </item>
     <item>
       <title>E.tree - HTB Cyber Apocalypse 2021</title>
-      <link>/posts/e.tree-htbcyberapocalypse2021/</link>
+      <link>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/e.tree-htbcyberapocalypse2021/</link>
       <pubDate>Sat, 24 Apr 2021 11:11:30 -0400</pubDate>
-      <guid>/posts/e.tree-htbcyberapocalypse2021/</guid>
+      <guid>https://raw.githack.com/Ze-Pacifist/ze-pacifist.github.io/qa-preview-9/docs/posts/e.tree-htbcyberapocalypse2021/</guid>
       <description>&lt;p&gt;&lt;strong&gt;tl;dr&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;X-Path injection&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
     </item>
   </channel>
